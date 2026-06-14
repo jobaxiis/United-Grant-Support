@@ -1,0 +1,3648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>United Grant Support (UGS) | Financial Support for Individuals & Families</title>
+  <meta name="description" content="United Grant Support (UGS) helps individuals and families across the USA, UK, Europe, and Canada access financial support for bills, housing, medical expenses, disability, retirement, and emergencies.">
+  <link rel="canonical" href="https://www.unitedgrantsupport.org/">
+
+  <meta property="og:title" content="United Grant Support (UGS) | Financial Support for Individuals & Families">
+  <meta property="og:description" content="Helping individuals and families access financial support for bills, housing, medical care, disability, and more.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.unitedgrantsupport.org/">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;800&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+/* ============================================
+   United Grant Support (UGS) - Stylesheet
+   ============================================ */
+
+:root {
+  --deep-blue: #0A3D91;
+  --deep-blue-dark: #072c69;
+  --deep-blue-light: #1554c2;
+  --gold: #F4B400;
+  --gold-dark: #d99a00;
+  --white: #ffffff;
+  --soft-gray: #F4F6F9;
+  --gray-100: #eef1f5;
+  --gray-300: #d6dde6;
+  --gray-600: #5a6b7d;
+  --gray-800: #243447;
+  --text-main: #1f2d3d;
+  --success: #1f8a4c;
+  --error: #c62828;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow-sm: 0 2px 8px rgba(10, 61, 145, 0.08);
+  --shadow-md: 0 8px 24px rgba(10, 61, 145, 0.12);
+  --shadow-lg: 0 16px 48px rgba(10, 61, 145, 0.16);
+  --container: 1200px;
+  --transition: 0.25s ease;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif;
+  color: var(--text-main);
+  background: var(--white);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Merriweather', Georgia, 'Times New Roman', serif;
+  color: var(--deep-blue);
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+a { color: var(--deep-blue); text-decoration: none; }
+img { max-width: 100%; display: block; }
+ul { list-style: none; }
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Skip link for accessibility */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: var(--gold);
+  color: var(--deep-blue-dark);
+  padding: 12px 20px;
+  font-weight: 700;
+  z-index: 2000;
+  border-radius: 0 0 8px 0;
+}
+.skip-link:focus { left: 0; }
+
+/* Focus visibility */
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* ============ Top utility bar ============ */
+.top-bar {
+  background: var(--deep-blue-dark);
+  color: #cfe0ff;
+  font-size: 0.85rem;
+  padding: 8px 0;
+}
+.top-bar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.top-bar a { color: #cfe0ff; }
+.top-bar a:hover { color: var(--gold); }
+.top-bar-left { display: flex; gap: 18px; flex-wrap: wrap; }
+.top-bar-left span, .top-bar-left a { display: inline-flex; align-items: center; gap: 6px; }
+.top-bar-flags { display: flex; gap: 6px; align-items: center; }
+.top-bar-flags span { font-size: 1rem; }
+
+/* ============ Header / Nav ============ */
+header.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1200;
+  background: var(--white);
+  box-shadow: var(--shadow-sm);
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: 'Merriweather', serif;
+  font-weight: 800;
+  font-size: 1.35rem;
+  color: var(--deep-blue);
+}
+.brand .crest {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, var(--deep-blue) 0%, var(--deep-blue-light) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+  flex-shrink: 0;
+  box-shadow: inset 0 0 0 3px rgba(244,180,0,0.35);
+}
+.brand .crest svg { width: 24px; height: 24px; }
+.brand .brand-text small {
+  display: block;
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 600;
+  font-size: 0.7rem;
+  letter-spacing: 1.5px;
+  color: var(--gold-dark);
+  text-transform: uppercase;
+}
+
+nav.main-nav ul {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+nav.main-nav a {
+  display: inline-block;
+  padding: 10px 16px;
+  font-weight: 600;
+  color: var(--gray-800);
+  border-radius: var(--radius-sm);
+  transition: background var(--transition), color var(--transition);
+  position: relative;
+}
+nav.main-nav a:hover,
+nav.main-nav a:focus-visible {
+  color: var(--deep-blue);
+  background: var(--soft-gray);
+}
+nav.main-nav a.active {
+  color: var(--deep-blue);
+}
+nav.main-nav a.active::after {
+  content: "";
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 4px;
+  height: 3px;
+  background: var(--gold);
+  border-radius: 2px;
+}
+nav.main-nav a.btn-apply {
+  background: var(--gold);
+  color: var(--deep-blue-dark);
+  margin-left: 8px;
+  box-shadow: var(--shadow-sm);
+}
+nav.main-nav a.btn-apply:hover { background: var(--gold-dark); color: var(--deep-blue-dark); }
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: 2px solid var(--deep-blue);
+  border-radius: var(--radius-sm);
+  width: 46px;
+  height: 46px;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+}
+.nav-toggle span,
+.nav-toggle span::before,
+.nav-toggle span::after {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--deep-blue);
+  position: relative;
+  transition: all var(--transition);
+}
+.nav-toggle span::before, .nav-toggle span::after {
+  content: "";
+  position: absolute;
+}
+.nav-toggle span::before { top: -7px; }
+.nav-toggle span::after { top: 7px; }
+
+/* ============ Buttons ============ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 30px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 1rem;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform var(--transition), box-shadow var(--transition), background var(--transition), color var(--transition);
+  text-align: center;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn-primary {
+  background: var(--gold);
+  color: var(--deep-blue-dark);
+  box-shadow: var(--shadow-md);
+}
+.btn-primary:hover { background: var(--gold-dark); color: var(--deep-blue-dark); box-shadow: var(--shadow-lg); }
+.btn-outline {
+  background: transparent;
+  color: var(--white);
+  border-color: var(--white);
+}
+.btn-outline:hover { background: var(--white); color: var(--deep-blue); }
+.btn-secondary {
+  background: var(--deep-blue);
+  color: var(--white);
+  box-shadow: var(--shadow-md);
+}
+.btn-secondary:hover { background: var(--deep-blue-light); color: var(--white); }
+.btn-block { width: 100%; }
+.btn-lg { padding: 16px 38px; font-size: 1.05rem; }
+
+/* ============ Hero ============ */
+.hero {
+  position: relative;
+  color: var(--white);
+  background-image: linear-gradient(120deg, rgba(7,44,105,0.93) 10%, rgba(10,61,145,0.85) 55%, rgba(21,84,194,0.75) 100%),
+    url('stev.jpg');
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+.hero-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  align-items: center;
+  padding: 90px 24px 80px;
+}
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(244,180,0,0.16);
+  border: 1px solid rgba(244,180,0,0.5);
+  color: var(--gold);
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+.hero h1 {
+  color: var(--white);
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  margin-bottom: 18px;
+}
+.hero h1 span { color: var(--gold); }
+.hero p.lead {
+  font-size: 1.15rem;
+  max-width: 540px;
+  color: #e3ecfb;
+  margin-bottom: 32px;
+}
+.hero-ctas { display: flex; gap: 16px; flex-wrap: wrap; }
+.hero-trust {
+  display: flex;
+  gap: 28px;
+  margin-top: 42px;
+  flex-wrap: wrap;
+}
+.hero-trust div { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 0.92rem; color: #dce8fc; }
+.hero-trust svg { color: var(--gold); flex-shrink: 0; }
+
+.hero-card {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.18);
+  backdrop-filter: blur(10px);
+  border-radius: var(--radius);
+  padding: 32px;
+  box-shadow: var(--shadow-lg);
+  width: 100%;
+  max-width: 720px;
+}
+.hero-card img {
+  border-radius: var(--radius-sm);
+  margin-bottom: 20px;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+.hero-card h3 { color: var(--white); font-size: 1.2rem; margin-bottom: 8px; }
+.hero-card p { color: #dce8fc; font-size: 0.95rem; margin-bottom: 16px; }
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  text-align: center;
+}
+.hero-stats div {
+  background: rgba(255,255,255,0.08);
+  border-radius: var(--radius-sm);
+  padding: 12px 6px;
+}
+.hero-stats strong { display: block; font-size: 1.3rem; color: var(--gold); font-family: 'Merriweather', serif; }
+.hero-stats span { font-size: 0.75rem; color: #cfe0ff; }
+
+/* ============ Section generic ============ */
+section { padding: 80px 0; }
+.section-soft { background: var(--soft-gray); }
+.section-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 56px;
+}
+.section-eyebrow {
+  display: inline-block;
+  color: var(--gold-dark);
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  margin-bottom: 12px;
+}
+.section-header h2 { font-size: clamp(1.7rem, 3.5vw, 2.4rem); margin-bottom: 14px; }
+.section-header p { color: var(--gray-600); font-size: 1.05rem; }
+
+/* ============ Page header (inner pages) ============ */
+.page-header {
+  background: linear-gradient(120deg, var(--deep-blue-dark), var(--deep-blue-light));
+  color: var(--white);
+  padding: 64px 0;
+  text-align: center;
+}
+.page-header h1 { color: var(--white); font-size: clamp(1.9rem, 4vw, 2.8rem); margin-bottom: 12px; }
+.page-header p { color: #dce8fc; font-size: 1.05rem; max-width: 640px; margin: 0 auto; }
+/* ============ Page Subnav (Back button + Breadcrumb) ============ */
+.page-subnav {
+  background: var(--soft-gray);
+  border-bottom: 1px solid var(--gray-200, #dde3ec);
+}
+.page-subnav .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+.page-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: var(--white);
+  border: 1px solid var(--gray-300, #cfd6e3);
+  color: var(--deep-blue);
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+  order: 1;
+}
+.page-back-btn:hover {
+  background: var(--soft-gray);
+  border-color: var(--deep-blue);
+  transform: translateX(-2px);
+}
+.page-back-btn svg { flex-shrink: 0; }
+
+.breadcrumb {
+  font-size: 0.88rem;
+  color: var(--gray-600);
+  order: 2;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.breadcrumb a {
+  color: var(--deep-blue);
+  font-weight: 700;
+  text-decoration: none;
+}
+.breadcrumb a:hover { text-decoration: underline; }
+.breadcrumb .sep { color: var(--gray-300, #cfd6e3); }
+.breadcrumb .current { color: var(--gray-700, #4a5568); font-weight: 600; }
+
+@media (max-width: 600px) {
+  .page-subnav .container { flex-direction: column; align-items: flex-start; }
+  .page-back-btn { order: 1; }
+  .breadcrumb { order: 2; }
+}
+
+
+
+/* ============ Cards ============ */
+.grid {
+  display: grid;
+  gap: 28px;
+}
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+.card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 32px 28px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--gray-100);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+
+.icon-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, var(--deep-blue), var(--deep-blue-light));
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  flex-shrink: 0;
+}
+.icon-circle svg { width: 28px; height: 28px; }
+.icon-circle.gold { background: linear-gradient(145deg, var(--gold), var(--gold-dark)); color: var(--deep-blue-dark); }
+
+.card h3 { font-size: 1.2rem; margin-bottom: 10px; }
+.card p { color: var(--gray-600); font-size: 0.97rem; }
+
+/* Grant category card */
+.grant-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--gray-100);
+  transition: transform var(--transition), box-shadow var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+.grant-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+.grant-card .grant-img {
+  height: 170px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.grant-card .grant-img::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(10,61,145,0) 40%, rgba(10,61,145,0.55) 100%);
+}
+.grant-card .grant-tag {
+  position: absolute;
+  bottom: 12px; left: 12px;
+  background: var(--gold);
+  color: var(--deep-blue-dark);
+  font-weight: 700;
+  font-size: 0.78rem;
+  padding: 5px 12px;
+  border-radius: 999px;
+  z-index: 1;
+}
+.grant-card-body { padding: 24px; flex: 1; display: flex; flex-direction: column; }
+.grant-card-body h3 { font-size: 1.1rem; margin-bottom: 8px; }
+.grant-card-body p { color: var(--gray-600); font-size: 0.93rem; flex: 1; margin-bottom: 16px; }
+.grant-card-body .amount { color: var(--deep-blue); font-weight: 800; font-size: 1.05rem; margin-bottom: 14px; }
+.link-arrow { font-weight: 700; color: var(--deep-blue); display: inline-flex; align-items: center; gap: 6px; }
+.link-arrow svg { transition: transform var(--transition); }
+.grant-card:hover .link-arrow svg { transform: translateX(4px); }
+
+/* ============ Benefits / about split ============ */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+.split img { border-radius: var(--radius); box-shadow: var(--shadow-md); width: 100%; height: 420px; object-fit: cover; }
+.split h2 { margin-bottom: 18px; }
+.split p { color: var(--gray-600); margin-bottom: 16px; }
+.check-list li {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 14px;
+  align-items: flex-start;
+  font-weight: 600;
+  color: var(--gray-800);
+}
+.check-list svg { color: var(--gold-dark); flex-shrink: 0; margin-top: 2px; }
+
+/* ============ Stats ============ */
+.stats-section {
+  background: linear-gradient(120deg, var(--deep-blue-dark), var(--deep-blue));
+  color: var(--white);
+}
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  text-align: center;
+}
+.stat-item strong {
+  display: block;
+  font-family: 'Merriweather', serif;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: var(--gold);
+}
+.stat-item span { color: #cfe0ff; font-weight: 600; letter-spacing: 0.5px; }
+
+/* ============ How it works (steps) ============ */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+  position: relative;
+}
+.step {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 32px 24px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--gray-100);
+  text-align: center;
+  position: relative;
+}
+.step .step-num {
+  width: 50px; height: 50px;
+  border-radius: 50%;
+  background: var(--deep-blue);
+  color: var(--gold);
+  font-family: 'Merriweather', serif;
+  font-weight: 800;
+  font-size: 1.3rem;
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 18px;
+}
+.step h3 { font-size: 1.05rem; margin-bottom: 8px; }
+.step p { color: var(--gray-600); font-size: 0.92rem; }
+
+/* ============ Testimonials ============ */
+.testimonial-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 30px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--gray-100);
+  position: relative;
+}
+.testimonial-card .stars { color: var(--gold-dark); margin-bottom: 14px; letter-spacing: 2px; }
+.testimonial-card p.quote { color: var(--gray-800); font-style: italic; margin-bottom: 20px; }
+.testimonial-author { display: flex; align-items: center; gap: 14px; }
+.testimonial-author img { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; }
+.testimonial-author strong { display: block; font-size: 0.95rem; color: var(--deep-blue); }
+.testimonial-author span { font-size: 0.82rem; color: var(--gray-600); }
+
+/* ============ FAQ Accordion ============ */
+.accordion-item {
+  background: var(--white);
+  border: 1px solid var(--gray-100);
+  border-radius: var(--radius-sm);
+  margin-bottom: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+.accordion-question {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 20px 24px;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--deep-blue);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  font-family: inherit;
+}
+.accordion-question .icon-plus {
+  flex-shrink: 0;
+  width: 24px; height: 24px;
+  border-radius: 50%;
+  background: var(--soft-gray);
+  display: flex; align-items: center; justify-content: center;
+  position: relative;
+  transition: transform var(--transition), background var(--transition);
+}
+.accordion-question .icon-plus::before,
+.accordion-question .icon-plus::after {
+  content: "";
+  position: absolute;
+  background: var(--deep-blue);
+  transition: transform var(--transition);
+}
+.accordion-question .icon-plus::before { width: 10px; height: 2px; }
+.accordion-question .icon-plus::after { width: 2px; height: 10px; }
+.accordion-item.active .icon-plus { background: var(--gold); }
+.accordion-item.active .icon-plus::before,
+.accordion-item.active .icon-plus::after { background: var(--deep-blue-dark); }
+.accordion-item.active .icon-plus::after { transform: scaleY(0); }
+
+.accordion-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, padding var(--transition);
+  padding: 0 24px;
+  color: var(--gray-600);
+}
+.accordion-item.active .accordion-answer {
+  padding: 0 24px 22px;
+}
+
+/* ============ Eligibility checker ============ */
+.eligibility-box {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  padding: 36px;
+  border: 1px solid var(--gray-100);
+}
+.eligibility-box h3 { margin-bottom: 6px; }
+.eligibility-box > p { color: var(--gray-600); margin-bottom: 24px; }
+.eligibility-result {
+  margin-top: 20px;
+  padding: 18px 20px;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  line-height: 1.6;
+  display: none;
+}
+.eligibility-result.show { display: block; }
+.eligibility-result.eligible {
+  background: #e6f4ec;
+  color: var(--success);
+  border: 1px solid #b9e3c8;
+}
+.eligibility-result.review {
+  background: #fff8e1;
+  color: var(--gold-dark);
+  border: 1px solid #ffe9a8;
+}
+.eligibility-actions {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.eligibility-actions .btn {
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 10px 18px;
+}
+
+/* ============ Forms ============ */
+.form-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  padding: 40px;
+  border: 1px solid var(--gray-100);
+}
+.form-row { margin-bottom: 22px; }
+.form-row label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--gray-800);
+  font-size: 0.95rem;
+}
+.form-row label .req { color: var(--error); }
+.form-row .hint { font-weight: 400; color: var(--gray-600); font-size: 0.85rem; display: block; margin-top: 4px; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; }
+
+input[type="text"], input[type="email"], input[type="tel"], input[type="date"],
+input[type="number"], select, textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1.5px solid var(--gray-300);
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  font-family: inherit;
+  background: var(--white);
+  color: var(--text-main);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--deep-blue);
+  box-shadow: 0 0 0 4px rgba(10,61,145,0.1);
+  outline: none;
+}
+textarea { resize: vertical; min-height: 130px; }
+
+input.invalid, select.invalid, textarea.invalid {
+  border-color: var(--error);
+  box-shadow: 0 0 0 4px rgba(198,40,40,0.08);
+}
+.error-message {
+  color: var(--error);
+  font-size: 0.85rem;
+  margin-top: 6px;
+  font-weight: 600;
+  display: none;
+}
+.error-message.show { display: block; }
+
+/* Radio / amount cards */
+.amount-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.amount-option { position: relative; }
+.amount-option input { position: absolute; opacity: 0; }
+.amount-option label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 16px 8px;
+  border: 1.5px solid var(--gray-300);
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  color: var(--deep-blue);
+  cursor: pointer;
+  transition: all var(--transition);
+  margin: 0;
+}
+.amount-option input:checked + label {
+  border-color: var(--gold);
+  background: var(--gold);
+  color: var(--deep-blue-dark);
+  box-shadow: var(--shadow-sm);
+}
+.amount-option input:focus-visible + label { outline: 3px solid var(--deep-blue); outline-offset: 2px; }
+
+.payment-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.payment-option input { position: absolute; opacity: 0; }
+.payment-option label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 18px 10px;
+  border: 1.5px solid var(--gray-300);
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  color: var(--gray-800);
+  cursor: pointer;
+  transition: all var(--transition);
+  text-align: center;
+  font-size: 0.9rem;
+}
+.payment-option input:checked + label {
+  border-color: var(--deep-blue);
+  background: var(--soft-gray);
+  color: var(--deep-blue);
+}
+.payment-option label svg { color: var(--deep-blue); }
+
+#customAmountWrap { display: none; margin-top: 14px; }
+#customAmountWrap.show { display: block; }
+
+/* Success message panel */
+.form-success {
+  display: none;
+  text-align: center;
+  padding: 50px 30px;
+}
+.form-success.show { display: block; }
+.form-success .icon-circle { margin: 0 auto 20px; width: 80px; height: 80px; background: linear-gradient(145deg, var(--success), #2ea861); }
+.form-success .icon-circle svg { width: 40px; height: 40px; }
+.form-success h2 { margin-bottom: 14px; }
+.form-success p { color: var(--gray-600); max-width: 560px; margin: 0 auto 10px; }
+
+/* ============ CTA band ============ */
+.cta-band {
+  background: linear-gradient(120deg, var(--deep-blue-dark), var(--deep-blue-light));
+  color: var(--white);
+  text-align: center;
+  border-radius: var(--radius);
+  padding: 56px 32px;
+  position: relative;
+  overflow: hidden;
+}
+.cta-band h2 { color: var(--white); margin-bottom: 12px; }
+.cta-band p { color: #dce8fc; max-width: 560px; margin: 0 auto 28px; }
+.cta-band .hero-ctas { justify-content: center; }
+
+/* ============ Footer ============ */
+footer.site-footer {
+  background: var(--deep-blue-dark);
+  color: #c9d8f4;
+  padding-top: 60px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+  gap: 40px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+.footer-brand .brand { color: var(--white); margin-bottom: 14px; }
+.footer-brand p { color: #aac0e8; font-size: 0.92rem; margin-bottom: 18px; }
+.footer-col h4 { color: var(--white); font-size: 1rem; margin-bottom: 18px; }
+.footer-col ul li { margin-bottom: 10px; }
+.footer-col a { color: #aac0e8; font-size: 0.92rem; transition: color var(--transition); }
+.footer-col a:hover { color: var(--gold); }
+.footer-contact li { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 14px; }
+.footer-contact svg { color: var(--gold); flex-shrink: 0; margin-top: 3px; }
+
+.social-icons { display: flex; gap: 10px; margin-top: 18px; }
+.social-icons a {
+  width: 38px; height: 38px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--white);
+  transition: all var(--transition);
+}
+.social-icons a:hover { background: var(--gold); color: var(--deep-blue-dark); transform: translateY(-3px); }
+
+.footer-bottom {
+  padding: 24px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.85rem;
+  color: #93acdb;
+}
+.footer-bottom a { color: #93acdb; }
+.footer-bottom a:hover { color: var(--gold); }
+.footer-bottom-links { display: flex; gap: 20px; flex-wrap: wrap; }
+
+.footer-disclaimer {
+  font-size: 0.78rem;
+  color: #7e98c8;
+  padding: 18px 0;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  text-align: center;
+  line-height: 1.7;
+}
+
+/* ============ Misc page elements ============ */
+.badge-row { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 24px; }
+.badge-row .badge {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--soft-gray);
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--deep-blue);
+  border: 1px solid var(--gray-100);
+}
+.badge-row .badge svg { color: var(--gold-dark); }
+
+.value-grid .icon-circle { margin-left: auto; margin-right: auto; }
+.value-grid .card { text-align: center; }
+
+.country-strip {
+  display: flex;
+  justify-content: center;
+  gap: 36px;
+  flex-wrap: wrap;
+  margin-top: 32px;
+}
+.country-strip div { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--deep-blue); }
+.country-strip span.flag { font-size: 1.6rem; }
+
+table.policy-table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+table.policy-table th, table.policy-table td {
+  border: 1px solid var(--gray-300);
+  padding: 12px 14px;
+  text-align: left;
+  font-size: 0.92rem;
+}
+table.policy-table th { background: var(--soft-gray); color: var(--deep-blue); }
+
+.legal-content h2 { margin-top: 36px; margin-bottom: 14px; font-size: 1.35rem; }
+.legal-content h2:first-child { margin-top: 0; }
+.legal-content p, .legal-content li { color: var(--gray-600); margin-bottom: 12px; }
+.legal-content ul { padding-left: 22px; list-style: disc; }
+.legal-content ul li { margin-bottom: 8px; }
+.legal-updated {
+  display: inline-block;
+  background: var(--soft-gray);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--deep-blue);
+  margin-bottom: 30px;
+}
+
+.guide-card {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: var(--white);
+  border: 1px solid var(--gray-100);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+}
+.guide-card .icon-circle { margin-bottom: 0; flex-shrink: 0; width: 70px; height: 70px; }
+.guide-card .icon-circle svg { width: 32px; height: 32px; }
+.guide-card-text { flex: 1; }
+.guide-card-text h3 { margin-bottom: 6px; }
+.guide-card-text p { color: var(--gray-600); font-size: 0.93rem; margin-bottom: 0; }
+
+/* fade-in animation on scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.in-view { opacity: 1; transform: translateY(0); }
+
+/* counters */
+.count-up { font-variant-numeric: tabular-nums; }
+
+/* ============ Responsive ============ */
+@media (max-width: 1024px) {
+  .hero-inner { padding-top: 60px; }
+  .hero-card { max-width: 480px; }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .steps { grid-template-columns: repeat(2, 1fr); }
+
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .split { grid-template-columns: 1fr; }
+  .split img { height: 320px; }
+  .split.reverse .split-img { order: -1; }
+}
+
+@media (max-width: 860px) {
+  .nav-toggle { display: flex; }
+  nav.main-nav {
+    position: fixed;
+    top: 0; right: -320px;
+    width: 300px;
+    height: 100vh;
+    background: var(--white);
+    box-shadow: -8px 0 30px rgba(0,0,0,0.15);
+    transition: right var(--transition);
+    padding: 90px 24px 24px;
+    z-index: 1100;
+  }
+  nav.main-nav.open { right: 0; }
+  nav.main-nav ul { flex-direction: column; align-items: stretch; gap: 6px; }
+  nav.main-nav a { padding: 14px 16px; }
+  nav.main-nav a.active::after { display: none; }
+  nav.main-nav a.active { background: var(--soft-gray); }
+  nav.main-nav a.btn-apply { text-align: center; margin-left: 0; margin-top: 10px; }
+  .nav-overlay {
+    display: none;
+    position: fixed; inset: 0;
+    background: rgba(7,44,105,0.5);
+    z-index: 1050;
+  }
+  .nav-overlay.show { display: block; }
+  .top-bar .container { justify-content: center; text-align: center; }
+}
+
+@media (max-width: 768px) {
+  section { padding: 56px 0; }
+  .grid-4, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: 1fr; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+  .form-grid { grid-template-columns: 1fr; }
+  .amount-grid { grid-template-columns: repeat(2, 1fr); }
+  .payment-grid { grid-template-columns: 1fr; }
+  .form-card { padding: 26px; }
+  .hero-stats { grid-template-columns: repeat(3, 1fr); }
+  .guide-card { flex-direction: column; text-align: center; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+  </style>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2248%22 fill=%22%230A3D91%22/><text x=%2250%22 y=%2266%22 font-size=%2250%22 fill=%22%23F4B400%22 text-anchor=%22middle%22 font-family=%22Georgia%22>G</text></svg>">
+
+  <style>
+    .program-section { scroll-margin-top: 100px; }
+    .program-block { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; padding: 60px 0; border-bottom: 1px solid var(--gray-100); }
+    .program-block:last-child { border-bottom: none; }
+    .program-block.reverse .program-img { order: 2; }
+    .program-img img { border-radius: var(--radius); box-shadow: var(--shadow-md); width: 100%; height: 360px; object-fit: cover; }
+    .program-block .amount-pill {
+      display: inline-block; background: var(--gold); color: var(--deep-blue-dark);
+      font-weight: 800; padding: 8px 18px; border-radius: 999px; font-size: 0.9rem; margin-bottom: 16px;
+    }
+    @media (max-width: 1024px) {
+      .program-block { grid-template-columns: 1fr; gap: 28px; padding: 40px 0; }
+      .program-block.reverse .program-img { order: -1; }
+      .program-img img { height: 260px; }
+    }
+    .page-section { scroll-margin-top: 80px; }
+
+    /* ============ Single-Page App Routing ============ */
+    .page-section { display: none; }
+    .page-section.active-page { display: block; }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ============ TOP BAR ============ -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          1-800-555-0199 (Toll-Free)
+        </span>
+        <span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+          Info@unitedgrantsupport.org
+        </span>
+      </div>
+      <div class="top-bar-flags">
+        <span>🇺🇸 🇬🇧 🇪🇺 🇨🇦</span>
+        <span>Serving USA · UK · Europe · Canada</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header">
+    <div class="navbar container">
+      <a href="#home" class="brand">
+        <span class="crest" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </span>
+        <span class="brand-text">
+          United Grant Support
+          <small>UGS &middot; Official Assistance Portal</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About UGS</a></li>
+          <li><a href="#programs">Grant Programs</a></li>
+          <li><a href="#eligibility">Eligibility</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#apply" class="btn-apply">Apply Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="nav-overlay"></div>
+
+    <main id="main-content">
+
+<div id="home" class="page-section">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content reveal in-view">
+          <span class="hero-eyebrow">Financial Assistance Program</span>
+          <h1>Helping Individuals and Families Access <span>Financial Support</span></h1>
+          <p class="lead">United Grant Support (UGS) connects eligible individuals, families, retirees, and people facing financial hardship with grant programs covering bills, housing, medical expenses, and more.</p>
+          <div class="hero-ctas">
+            <a href="#apply" class="btn btn-primary btn-lg">Apply for a Grant</a>
+            <a href="#eligibility" class="btn btn-outline btn-lg">Check Eligibility</a>
+          </div>
+          <div class="hero-trust">
+            <div>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Trusted Assistance Network
+            </div>
+            <div>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              Fast Application Review
+            </div>
+            <div>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Secure & Confidential
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card reveal in-view">
+          <img src="people.jpg" alt="A family at home looking over financial documents together" />
+          <h3>Real Support, Real People</h3>
+          <p>Our grant programs are designed for everyday people: families managing bills, retirees on fixed incomes, individuals living with disabilities, and widows rebuilding their lives.</p>
+          <div class="hero-stats">
+            <div><strong class="count-up" data-target="48000" data-suffix="+">0</strong><span>Applications Reviewed</span></div>
+            <div><strong class="count-up" data-target="7" >0</strong><span>Grant Categories</span></div>
+            <div><strong class="count-up" data-target="4">0</strong><span>Regions Served</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUICK ELIGIBILITY CHECKER (HOME) ============ -->
+    <section class="section-soft">
+      <div class="container">
+        <div class="eligibility-box reveal" style="max-width: 720px; margin: 0 auto;">
+          <h3>Quick Eligibility Checker</h3>
+          <p>Tell us where you live and a bit about your situation, and we'll point you to the grant program that fits you best.</p>
+          <form id="homeEligibilityForm" novalidate>
+            <div class="form-row">
+              <label for="homeEligCountry">Where do you live? <span class="req">*</span></label>
+              <select id="homeEligCountry" name="country" required>
+                <option value="">Select your country</option>
+                <option value="USA">United States</option>
+                <option value="UK">United Kingdom</option>
+                <option value="Europe">Europe (EU)</option>
+                <option value="Canada">Canada</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="homeEligSituation">Which best describes your current situation? <span class="req">*</span></label>
+              <select id="homeEligSituation" name="situation" required>
+                <option value="">Select your situation</option>
+                <option value="bills">Struggling to pay household bills or utilities</option>
+                <option value="housing">Need help with rent, mortgage, or housing costs</option>
+                <option value="medical">Facing medical or healthcare expenses</option>
+                <option value="disability">Living with a disability and need support</option>
+                <option value="widow">Recently lost a spouse or partner</option>
+                <option value="retirement">Retired or nearing retirement and need support</option>
+                <option value="emergency">Dealing with an unexpected financial emergency</option>
+                <option value="other">Other financial hardship</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Check Eligibility</button>
+            <div id="homeEligibilityResult" class="eligibility-result" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT UGS ============ -->
+    <section>
+      <div class="container split">
+        <div class="reveal">
+          <span class="section-eyebrow">About United Grant Support</span>
+          <h2>Connecting People With the Support They Deserve</h2>
+          <p>United Grant Support (UGS) was created to help individuals and families navigate financial hardship by connecting them with available grant programs across the USA, UK, Europe, and Canada.</p>
+          <p>Whether you're behind on utility bills, facing housing instability, managing medical costs, living with a disability, or adjusting to life as a widow or retiree, our team is here to guide you through the application process step by step.</p>
+          <ul class="check-list">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              Free guidance through every stage of your application
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              Multiple grant categories tailored to real-life situations
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              Confidential handling of your personal information
+            </li>
+          </ul>
+          <a href="#about" class="btn btn-secondary">Learn More About UGS</a>
+        </div>
+        <div class="split-img reveal">
+          <img src="family pic.png" alt="A family reviewing paperwork together at home, discussing financial assistance options">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BENEFITS ============ -->
+    <section class="section-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Why Choose UGS</span>
+          <h2>Benefits of the UGS Program</h2>
+          <p>We make it simple to find and apply for the financial support that matches your situation.</p>
+        </div>
+        <div class="grid grid-4">
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h3>No Cost to Apply</h3>
+            <p>Submitting your application through UGS is completely free, with no hidden charges.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3>Confidential & Secure</h3>
+            <p>Your personal and financial information is handled with strict confidentiality and care.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3>Quick Review Process</h3>
+            <p>Our team reviews applications promptly and keeps you updated by email and phone.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Support for Every Situation</h3>
+            <p>From families to retirees, disabled individuals to widows, there's a grant category for you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GRANT CATEGORIES ============ -->
+    <section>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Available Programs</span>
+          <h2>Grant Categories</h2>
+          <p>Explore the financial assistance programs available through United Grant Support.</p>
+        </div>
+        <div class="grid grid-4">
+
+          <div class="grant-card reveal">
+            <div class="grant-img" style="background-image:url('sss.jpg')">
+              <span class="grant-tag">Housing</span>
+            </div>
+            <div class="grant-card-body">
+              <h3>Housing Support Grant</h3>
+              <p>Assistance with rent, mortgage payments, and housing-related emergencies.</p>
+              <span class="amount">Up to $20,000</span>
+              <a href="#housing" class="link-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+            </div>
+          </div>
+
+          <div class="grant-card reveal">
+            <div class="grant-img" style="background-image:url('think.jpg')">
+              <span class="grant-tag">Utilities</span>
+            </div>
+            <div class="grant-card-body">
+              <h3>Utility Bills Grant</h3>
+              <p>Help covering electricity, gas, water, and heating costs for eligible households.</p>
+              <span class="amount">Up to $5,000</span>
+              <a href="#utility" class="link-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+            </div>
+          </div>
+
+          <div class="grant-card reveal">
+            <div class="grant-img" style="background-image:url('Hospital.jpg')">
+              <span class="grant-tag">Medical</span>
+            </div>
+            <div class="grant-card-body">
+              <h3>Medical Assistance Grant</h3>
+              <p>Support toward medical bills, treatments, prescriptions, and healthcare costs.</p>
+              <span class="amount">Up to $10,000</span>
+              <a href="#medical" class="link-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+            </div>
+          </div>
+
+          <div class="grant-card reveal">
+            <div class="grant-img" style="background-image:url('Disable.jpg')">
+              <span class="grant-tag">Disability</span>
+            </div>
+            <div class="grant-card-body">
+              <h3>Disability Support Grant</h3>
+              <p>Financial aid for individuals living with disabilities to ease daily living costs.</p>
+              <span class="amount">Up to $10,000</span>
+              <a href="#disability" class="link-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+            </div>
+          </div>
+
+          <div class="grant-card reveal">
+            <div class="grant-img" style="background-image:url('Widow.jpg')">
+              <span class="grant-tag">Widow Support</span>
+            </div>
+            <div class="grant-card-body">
+              <h3>Widow Assistance Grant</h3>
+              <p>Dedicated financial support to help widows manage expenses during difficult transitions.</p>
+              <span class="amount">Up to $10,000</span>
+              <a href="#widow" class="link-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+            </div>
+          </div>
+
+          <div class="grant-card reveal">
+            <div class="grant-img" style="background-image:url('Retirement.jpg')">
+              <span class="grant-tag">Retirement</span>
+            </div>
+            <div class="grant-card-body">
+              <h3>Retirement Support Grant</h3>
+              <p>Supplemental assistance for retirees managing living costs on a fixed income.</p>
+              <span class="amount">Up to $10,000</span>
+              <a href="#retirement" class="link-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+            </div>
+          </div>
+
+          <div class="grant-card reveal">
+            <div class="grant-img" style="background-image:url('LLL.jpg')">
+              <span class="grant-tag">Emergency</span>
+            </div>
+            <div class="grant-card-body">
+              <h3>Emergency Financial Assistance Grant</h3>
+              <p>Rapid support for urgent, unexpected financial hardships and crises.</p>
+              <span class="amount">Up to $20,000</span>
+              <a href="#emergency" class="link-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+            </div>
+          </div>
+
+          <div class="grant-card reveal" style="background:linear-gradient(145deg, var(--deep-blue), var(--deep-blue-light)); color:#fff;">
+            <div class="grant-card-body">
+              <h3 style="color:#fff;">Not Sure Which Grant Fits You?</h3>
+              <p style="color:#dce8fc;">Use our quick eligibility checker or speak with our support team to find the right program for your situation.</p>
+              <a href="#eligibility" class="btn btn-primary">Check Eligibility</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Simple Process</span>
+          <h2>How It Works</h2>
+          <p>Applying for a UGS Grant takes just a few minutes.</p>
+        </div>
+        <div class="steps">
+          <div class="step reveal">
+            <div class="step-num">1</div>
+            <h3>Check Eligibility</h3>
+            <p>Use our eligibility checker to see which grant programs may be available to you.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">2</div>
+            <h3>Complete Application</h3>
+            <p>Fill out our secure online application with your personal and financial details.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">3</div>
+            <h3>Application Review</h3>
+            <p>Our team reviews your submission and verifies the information provided.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">4</div>
+            <h3>Receive Updates</h3>
+            <p>We contact you by email and phone with the status of your application and next steps.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ANIMATED STATS ============ -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <strong class="count-up" data-target="48000" data-suffix="+">0</strong>
+            <span>Applications Received</span>
+          </div>
+          <div class="stat-item reveal">
+            <strong class="count-up" data-target="7">0</strong>
+            <span>Grant Categories</span>
+          </div>
+          <div class="stat-item reveal">
+            <strong class="count-up" data-target="4">0</strong>
+            <span>Regions Supported</span>
+          </div>
+          <div class="stat-item reveal">
+            <strong class="count-up" data-target="98" data-suffix="%">0</strong>
+            <span>Applicant Satisfaction</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SUCCESS STORIES ============ -->
+    <section>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Success Stories</span>
+          <h2>What Applicants Are Saying</h2>
+          <p>Real feedback from people who applied for support through UGS.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="quote">After losing my husband, I struggled to keep up with life's responsibilities alone. UGS provided the support I desperately needed and helped restore hope during one of the hardest times of my life.</p>
+            <div class="testimonial-author">
+              <img src="Don.jpg" alt="">
+              <div><strong>Carol S.</strong><span>Ohio, USA</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="quote">I was on the verge of losing my home after months of financial hardship. Every day felt like a battle, and I didn't know where to turn. UGS gave me hope when I needed it most. Their support and guidance helped me through one of the darkest periods of my life, and I will always be grateful for the assistance I received.</p>
+            <div class="testimonial-author">
+              <img src="smile.jpg" alt="">
+              <div><strong>Deborah L.</strong><span>Manchester, UK</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="quote">It hasn't been easy with financial hardship due to a temporary job loss, I was worried about supporting my family. The assistance I received through UGS provided much-needed relief and helped me get back on my feet.</p>
+            <div class="testimonial-author">
+              <img src="Young.jpg" alt="">
+              <div><strong>Joseph W.</strong><span>Florida, USA</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="quote">When an unexpected emergency put a strain on my finances, I was unsure how I would manage. Thanks to UGS, I was able to access support quickly, and the guidance throughout the application process was excellent.</p>
+            <div class="testimonial-author">
+              <img src="ogo.jpg" alt="">
+              <div><strong>Hannah B.</strong><span>New York, USA</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="quote">Unexpected medical expenses put me under tremendous financial pressure. As a retiree, I didn't know where to turn until UGS helped me secure the assistance I needed.</p>
+            <div class="testimonial-author">
+              <img src="old.jpg" alt="">
+              <div><strong>Robert D.</strong><span>Ontario, Canada</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="quote">As a student, I was struggling to balance tuition fees, books, and everyday living expenses. There were moments when I considered putting my education on hold because I simply couldn't afford to continue. UGS gave me the opportunity and support I desperately needed. Thanks to their assistance, I can stay focused on my studies and continue working toward my dreams without the constant burden of financial stress.</p>
+            <div class="testimonial-author">
+              <img src="emily.jpg" alt="">
+              <div><strong>Emily R.</strong><span>Texas, USA</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="quote">As a retired man living on a fixed income, rising costs made it difficult to keep up with essential expenses. I often worried about how I would cover my bills and maintain my independence. UGS was a true blessing during a challenging time. The support I received brought peace of mind, financial relief, and renewed confidence. I am deeply grateful for the kindness and assistance that helped me regain stability.</p>
+            <div class="testimonial-author">
+              <img src="finest.jpg" alt="">
+              <div><strong>Edward G.</strong><span>Alabama, USA</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DOWNLOADABLE GUIDE ============ -->
+    <section class="section-soft">
+      <div class="container">
+        <div class="guide-card reveal">
+          <div class="icon-circle gold">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+          </div>
+          <div class="guide-card-text">
+            <h3>Download Our Free Grant Information Guide</h3>
+            <p>Get a complete overview of all UGS grant categories, eligibility guidelines, and application tips in one easy-to-read PDF.</p>
+          </div>
+          <a href="data:application/pdf;base64,JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgMTAgMCBSIC9NZWRpYUJveCBbIDAgMCA2MTIgNzkyIF0gL1BhcmVudCA5IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9Db250ZW50cyAxMSAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDkgMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjYgMCBvYmoKPDwKL0NvbnRlbnRzIDEyIDAgUiAvTWVkaWFCb3ggWyAwIDAgNjEyIDc5MiBdIC9QYXJlbnQgOSAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNyAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDkgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago4IDAgb2JqCjw8Ci9BdXRob3IgKFVuaXRlZCBHcmFudCBTdXBwb3J0IFwoVUdTXCkpIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjA2MTMxMTExMTArMDAnMDAnKSAvQ3JlYXRvciAoXCh1bnNwZWNpZmllZFwpKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjA2MTMxMTExMTArMDAnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAoXCh1bnNwZWNpZmllZFwpKSAvVGl0bGUgKFVHUyBHcmFudCBJbmZvcm1hdGlvbiBHdWlkZSkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago5IDAgb2JqCjw8Ci9Db3VudCAzIC9LaWRzIFsgNCAwIFIgNSAwIFIgNiAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjEwIDAgb2JqCjw8Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDE4NjkKPj4Kc3RyZWFtCkdhdWBUYWBjRHUmQTc8WnFDaS4lOloybD82bHFvO0clTmhTUTx1OFleYSgyQWk+LXNON1htWVlpMWVKWlYkVDpwNGtnTj1UWHFiXkthJkNIcGdOPCdTLG4jLV9RVlEiUWlrZVQwW0s7dHFCb05CN21CSkVJRklwNW4zX1JAcV5nS10qIz0oZFsvXihJJSVJWCZxJ2AvLVNJZzInSytISS4hYlVta1tbQDtrRzxpUztFcVdsQlIrTWlSXjRgK2ojal1fRUAlLSRfJVFHTlNpN14iVChnJyleaVI7S0IoXGJKQTZpbzwpazd1ZSZBUWJyPSpcUWwhbU4xNXVLQlglQ2hudDVvJlckSCU1RlhRVVBMYFRPYk9gUS1sbVA4X1g9K0p0ZkFFcFdDVFFlJyhtJWBLQTYuV0NYXV5XSF5aRGRnQVw9MHAlUUNkaDZ1VUsoZ0ZucUlycjBRJU9fazlzXXM2ZFo4NSNBc2RBQjtxYkc9OiIjK2QyXWJxa2JbVSNAYmVMIjoycEYuVUY4VmQyLStSbEA4MjomX18+M2cvVjBBR2c+S21DXiQjW1RtaTdtWzd1dSRIXS0mRF4oMSE5TClTWEVubz9WKyRnaW4oOkFbcXEjU1swMzUtMltqXFxRVT1EWFNqcEwxRzIjMVlaMmEmWCdLJDcqXFQmWio5LXBdZj5SbDNiRVc5U2hmTTErNigtZDVTIT5dUmc8TVUxbjoyOGEiRyhOTFAoP241cERyOXNrT09JczNvLWVzbnNkY19TWSVFKWlzNSdPcTc9TTxAIlswWi1LLEdAJFUiJDRyQjM+JVtGY1pQVEdmaykqZypLJzw/TVJGPiU7bHBSViVFTlhPJWw8L3VqJ0poLlAiYGs/NVFyZGEnLighcjBDYTE+R1tzaz8vUUk/Wz0uZC1AN3JNV2FbU2NNQW46JzZLOFxSI1c+TTpAcSs1QUgtI2c8QjU2Rjp1PyZSYURzIjpnX1NiPmJGNjE6KCI8PU4vUidzQnRBI3U3UWJbZFhyajkoPmdYKi9OJnJrLF9hKSJPamZCSjwqRXVjVGtSWHFlUmcmSmFPNWlNc2U3N1ZHL1MlNmRcPVRKMlMoSXVhOXNER3A0YSVqc2tWNjRLalM2NkU3ZzFxQWMqYmtqVUhYVStoKDc6TkcnMi81ayc+T05cPGc+cWtMRGpcJSo+X3VUN3I7ai84NV5gSkcnckJBcVpfM3FfKyorRlF1THJDRC1HPFUuaUw0JCsvMU1vLV9EXWtjZGdKUXM+J2JyU2xJPmdVOkdxci9nXiouISdFQUtCbE46PS9xazw7aThuITxYVlRdXUdhLmxFTFFMMD1Hbj4wQWJaRClNKTpGOm9LSzlEQ2gvTzokNzRdPWNvIS86UDU+JmFTTnUoOzJBRVJuPD9rP19BVnVNPTZuQWAmTUhLbG0/M2MtMj81TCxbYE0sbTolMUUvL1g8X2hAQFU1bEtRMSUmLGxEPzBRREZLRkxZQE5TKCltP15rTmhlOilJWyZmNytdLj9BYlRmUksobEtxLVpdWztsaWEzbkdtM1JKMEZiT2NBUSMsSG4ncFwtTSokI1pBMmIyVTpiTSgjUzJSJmNMYTpAO1RgLmApbEVNSGNBJFM3K0taMEtjKWhLX3U3WEE2JD5Mb0ZYcWRjIzIiNWFcR2BrK2hrSiNDckgvcFRyQV5YWDI5P0AtME5NMD5AVktuKylzams/YDBoayVsLTRqZUJPXyVYRGc0OyxaISVtWSI1RFo1cVtQIU5aXUBSMk9PRU43YUE6PDBxJ2ZIJ0RYaSssXG9uMStBT1AtPyIhPEA1MElGIjJhTSk5KzdPMWokIm1OVklta3MmV10vTDkrbCNMV1Q6KSVMIlxUPkNtISMsVmNrI1ttYSE5Rmw1NikuQCtFXS1XMiglcUFCbWJJbicxLW9QUD8rL1QobDgzI1haIUplTVhuSmkvMjJGbFI2MjA3JUV1VSleOVFqODVgcEhtXyc6cjsnI3NgaiFrXlcwKE83cF46YFooND5VJ3JYQz01aSdIWFxqM2BsWnM0MEdgTTctJWpWRjRzIkE4Z00qXENFYVIiLSRnYFhRXklba0oiSzIyYU9oZC1fJFxyR0FKailPJEsxVmlLSS87SjFNTEdyVjo4LHJjTGZoLVQ9cmNiRG5PT11oJmtsTD9KQSxUXj1SUz8/PlQ7SlhJRmNFPnFaVCZbWzEwR1k3bCNrZl1tZSMlUDFqcEdvYC4kK1lmPDMsY21sTltiJWUlcC48YHVUIksjZGBrN1orYzU3TV1tZCpFOSZnTztVKWBKZnNyRGgoSGxdLmhCNScxWGhRO25fM0NialxcPXNIYS4ocDtCJidqQCdcXDc0JUVTMkhYRkc4Mi8hb19vakxEZj0kSjo2MldgTjlTYlVYXD5rRT5jSmcmOmZBTTooRC9eOydMKlFcPlNcaChHdGVrcEJoKFxgR2RaRDA+PGNRZyVvV2k5alR+PmVuZHN0cmVhbQplbmRvYmoKMTEgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMjEzNAo+PgpzdHJlYW0KR2F1SEw5bEpjRyZBQDcuYmI7aGBLcm10UWpII2xqZ01PTU5NSmdtJiNTdEw4UT11Mjk2bjBBcWZEZzs0Lio4YVs9R1ssJy5HUWxzN0YiJDBSPF8uMT5sPGQ8cy5eIlxZOE91O28+J3MrW0sldCIhZ25DaTpVPzdzJzxkdWZFYV1ySkU6VixFXFcvYkFxVkRKdF5dIzc2LTZuIUtgS0ZRdDJFUTN1UXQ9WFZuXSdVdTBgKTBfR1AoVUplbUBCLlplKyNpMVVLQyklKipmNjlZaCY1RT1kSG5YJW80SWYhVkJjb0dybyFhZz9WV1E0NiEkJSdwXUA6P08mMlVFSl1lUDFnVm9FKipDZkEwYjdhUDRLTHRUJk9FV1pmV0grRldWNXJDKkFyPUtzVDhTJk0mKUpAXEZaJyhNO0xEPSxcUFBgaGhwUC5OaF9wSzNDLCJcVFZUaTNsY0M8Tm1lZlo1b2IsVDVXakUoX1VWXTU3bFdJMkU6NG1HSlxhS0I3MTs6ZytwQWImIlwvdWdOJDF1XWo8MldeYzNtYCZxUDopbyVFXVk3USI/ZCsmTWxicTxhPlB0VzpxaUpyJC5WUihtZiNLJig2MmdQU2BVa2AjTWtuUSdRSk8wPTZtNTM/XHV1YlReSFJAV0czNCNvXlYiMGZLQjo3WV1gYT5TQV5MWkNqVm9JUDpKcipBZSxraGFcOUhnOnEsX0hbazBeWTgwJERsLS5aYmM0KyRaaWA3LVgrcSxTNiMxW24iKk5Lc1pZZDE+KkheUCgmMDBUSTtwRVQvSXBtQ1I3KC1cUiguQjc+TUJXZ09xODFEa0gxLCczOVQmLGFwVFpSPiM2bUQsOyw6XiNSLCozZDtERDZQLThxRC8jMCdTbzFYOmMqa2AxKD5TMSg+KypBIkdIOG1DYkEvWCtfdVNGLkBrSDs7LUp1NCp0WjtMby8+Y1BhYkFfbF5kMGBxR1tUIV5xU1RjNF4/O2VaNEwrPy1LMElUOEhlUCElYSRPRVhGczBcX1hwczNvcGFQZzxRWVBLVzt1RnREXjJMbjRaOTQvU2UkJl9GTiorMSInYjkzTzduWz06YGBAbjZodCpdZlBtLyxcT1AwZlBrLlJeOWEyYmJSRltWZEYoTVROOyRsPmcqMmRXIW1MX2pBPEhqKDgiYW41UzJDKCQvRkcrMl8rRjRWOXBEZ0AsKF9jRHRVZkc9YikyZCNjbF5UZF9aNWVKbFx1cTBPOWlXKWA7OVIqM2JTMWY3Z047IyRSRjJsIiU+SWguLGxfSEYpOidEQG43Jy1QS2A6JXBFWShvczAkOyQrPFliTC1RJSoxZEljSF1KK3BLLjdcUmBTUGVPMzNIPD5XWFFYQCsuL14qTTdNMTEiTiNXcEgrYmtGc1klWDM5PGlsIkBQU1hISUpLSCZETyRWOzRpVmVNSEE6R1UiX2lNNTonX2VOI0RFYDlyRjoubUQmaTUia0ZsKGZkbV8vQ2xhdT5OJ2lqKSchYEdLMFFiOmhqXjJIb0dSXTtgdEtsNlQnLVdwJz46JEtONnRqTT9fUSxzVEBFUmNwTmhVQ1hMKWJfRiVcWV1WJkppVmhmc1MkRlhjWGluUV9FcGdPPjVNPCwvMjZIQEdhciYjWlVTbS5GQ2JpOjRLMzBbPVAvSGRIOl40bWprbF1lMkErMHBYX14kR1VVWl02XylVN1g6LVpXZCJsR2FmQkVZaFBxNkokR1BGZUpQPTI9UlAic1okJ1FiXTorUWE0IWInQzgvSnVFJGokWlMsZTBBPyYvVTVQRCQuP0A8JkAhRmZYTkQ1RGBjMl1EKEpiJmlIOUcvYzNbPDAoa1FKR0gwJ11BSFxRJ0c6WVsmXHE7Yl9sMmtRQzlTV19ARGtWYEUiPWBNS1NwNCJnPGRqLzZwKzhqSyRXZG5xZkImWFZhLDZsSCw0Tz5xTHU1VlNZQiEuUGUpKEBSalBqRV5pZGctJ1ZhVy0pVlNecF09Zk4kZE5VOXAsIi5FNi9tTlg/VGdSW2ZQbTQvRSg5O2QkVXAmLjZrXyVnUFtgdVJeSCVLWDNbK0lKZHUlTC9rc2YsW19CLkojbDBHYVhkYE1SLzZ0ZkJDKzZCaCwncS0jbzVCcWg9VC9Mb1RQRFFROlM8VEMqQjdFUSo9IT4hPXIsbCxVOkszdFByOVI8OzFdMFE+Ol4zKXBMXyU3M3RtZS5PVmc3IiJePkZkOCUnKmdMLz8jMUF1QWFePCJJZSsoQCMvWDQtdDJlZEFuJidrK0phTSZLMFtcJ0s+OlFaIVFOIklYWEhsQWFHLzhNMnMlW2oiaWwkMilORSs7PUkzY1FaZ1RUTFlTRjRwTC1cZUU5Rm8pNyhqWystTC0jbycyZWU3TD8uVz1aU1xDJ1hnPiheaFJPKTU4L05DaTcwYi0uIygzSlZtK1lZIkROUmI+N108bUxsMCk6KzEsWzBfTEM7aVZoRT5RXjJGb01PLiFIWyE5WklqNXJtQ0lEaUs6ODxpSEZvViQtTmlycDpZXlNdZWYwXydBIjdYQDVyNT5rbklwYDlWcSIzJSgxUlhhaFwvOlkrMm8yXSUsSU1uJFBxVmxzcCZIVihiJD9NNlEsdFVQYFdAWVBxMEBfT2RzX0kjYEtUckZmUU5nUmJtVGVdS28vZnJmXWNYWkU7JT9iOj8kI1tbYVlANDNnKm4kdCFTJz41c0VFTVE+T1kqaSVoVV9sXTZJdCVTQ0FcNlFMWDM4dVQ+Y1VRcjdoWT0wRm86QzFFdVxYLFRLOyUqNEUhPWhfM3JmcEdWWzZvKUghP2A8LnE1WD0rcFAsSSc2bElpV04kVSNAc0NVKEJ+PmVuZHN0cmVhbQplbmRvYmoKMTIgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggNDEyCj4+CnN0cmVhbQpHYXJWSmI+LHIvJkE3YGZrMUNrZGlmSC5ZI1NRZFgkYF5jMWlbLkZbYidAQyxXVlpAKk9xciUmLyQ2NTlmcFQrMyxHTys7L21AMS1pb3UpSmEsaCRcX0BqcDFoVz0kTGBHXDlaK1xPMTpoJT8rVScjWVlcK147bDk4VFVuQzNSZD4sX0wxV0s/dG1LJy1LclpBUCZXMTw3UD9jLE5WLUBjSmhGPE5XWElJT0xTOG5tTFw5OEJKKFZQXVciLFtUb3EzYEc2QCFLczpnS2NvO2M5W10/KXJTQTN0LC9EV0ZETi8xdGlFXDdHaTchVFdxcTBWQj8yK01bOWpYPWNPPVdPPS8qUzBWMnA4cT1QaGRfPWBJdDRbUG5GPic3ZkhGQFRvRDNhLk5pO2FaYyxYMG0vLmFVNVMlKVpHK0g6Ims4QEg4UElSNDRgITRrJUxoJj0sYmskbDhIUCFMZjk8bk0/VDsxXFFlKTxBVSxuR21mKjBgYElUZ2Y2UCI6bUNIKE9BaCRHLjVUS1BGL0tuNl0vOFYsRCZLRlhDdX4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgMTMKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAwMCBuIAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTUgMDAwMDAgbiAKMDAwMDAwMDcwOSAwMDAwMCBuIAowMDAwMDAwOTAzIDAwMDAwIG4gCjAwMDAwMDA5NzEgMDAwMDAgbiAKMDAwMDAwMTI4MCAwMDAwMCBuIAowMDAwMDAxMzUxIDAwMDAwIG4gCjAwMDAwMDMzMTIgMDAwMDAgbiAKMDAwMDAwNTUzOCAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzw5ZmRkYjY2YWRmZDY0ZmY5NjE5MGY0MTU2ZjZiMWU1Yz48OWZkZGI2NmFkZmQ2NGZmOTYxOTBmNDE1NmY2YjFlNWM+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDggMCBSCi9Sb290IDcgMCBSCi9TaXplIDEzCj4+CnN0YXJ0eHJlZgo2MDQxCiUlRU9GCg==" class="btn btn-secondary" download>Download Guide</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ PREVIEW ============ -->
+    <section>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Common Questions</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>Quick answers to the questions we hear most often.</p>
+        </div>
+        <div class="accordion" style="max-width:800px; margin:0 auto;">
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Who is eligible to apply for a UGS grant?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>Eligibility varies by grant category, but generally includes individuals and families in the USA, UK, Europe, and Canada facing financial hardship related to bills, housing, medical costs, disability, retirement, or the loss of a spouse. Visit our Eligibility page for full details.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Is there a fee to apply?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>No. Submitting an application through United Grant Support is completely free.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              How long does the review process take?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>Our team reviews applications as quickly as possible. Once submitted, you'll receive a confirmation, and a member of our team will follow up by email or phone with updates on your application status.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              What payment methods are available for receiving funds?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>Approved applicants can choose to receive funds via direct bank transfer (ACH), check mailed, prepaid debit card, or mobile deposit, depending on what is available in their region.</p>
+            </div>
+          </div>
+        </div>
+        <div style="text-align:center; margin-top:32px;">
+          <a href="#faq" class="btn btn-secondary">View All FAQs</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT INFO / CTA ============ -->
+    <section class="section-soft">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Ready to Apply for Financial Assistance?</h2>
+          <p>Our team is ready to help you take the first step toward the support you need. Applications take just a few minutes to complete.</p>
+          <div class="hero-ctas">
+            <a href="#apply" class="btn btn-primary btn-lg">Start Your Application</a>
+            <a href="#contact" class="btn btn-outline btn-lg">Contact Our Team</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+<div id="about" class="page-section">
+    <div class="page-subnav">
+      <div class="container">
+        <button type="button" class="page-back-btn" data-gsg-back aria-label="Go back to previous page">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          Back
+        </button>
+        <div class="breadcrumb"><a href="#home">Home</a><span class="sep">/</span><span class="current">About UGS</span></div>
+      </div>
+    </div>
+
+
+    <section class="page-header">
+      <div class="container">
+        <h1>About United Grant Support</h1>
+        <p>Our mission is to make financial assistance programs easier to find, understand, and access for people who need them most.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container split">
+        <div class="reveal">
+          <span class="section-eyebrow">Our Story</span>
+          <h2>Built to Bridge the Gap Between People and Support Programs</h2>
+          <p>United Grant Support (UGS) was founded with a simple goal: to help individuals and families across the USA, UK, Europe, and Canada navigate the often confusing world of financial assistance programs.</p>
+          <p>Every year, thousands of people miss out on grants and support they qualify for simply because they don't know where to start, what's available, or how to apply. UGS exists to close that gap — providing clear information, a streamlined application process, and a dedicated team to guide applicants through every step.</p>
+          <p>From families struggling with utility bills to retirees facing rising costs, from individuals living with disabilities to widows adjusting to life-changing circumstances, our programs are designed around real situations and real needs.</p>
+        </div>
+        <div class="split-img reveal">
+          <img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&w=900&q=80" alt="A support advisor reviewing documents with an elderly applicant">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">What Drives Us</span>
+          <h2>Our Core Values</h2>
+          <p>These principles guide every interaction we have with applicants.</p>
+        </div>
+        <div class="grid grid-3 value-grid">
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 1 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3>Compassion</h3>
+            <p>We understand that asking for financial help can be difficult. Every applicant is treated with dignity, patience, and respect.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3>Integrity</h3>
+            <p>We're transparent about our process, never charge hidden fees, and protect every applicant's personal information.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3>Reliability</h3>
+            <p>From submission to follow-up, applicants can count on timely communication and clear next steps.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Inclusivity</h3>
+            <p>Our programs are designed to serve a wide range of life situations, ages, and backgrounds across four regions.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h3>Accessibility</h3>
+            <p>No application fees, plain-language forms, and support available for those who need extra help applying.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg>
+            </div>
+            <h3>Accountability</h3>
+            <p>We hold ourselves to high standards in how applications are handled, reviewed, and communicated.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <strong class="count-up" data-target="48000" data-suffix="+">0</strong>
+            <span>Applications Received</span>
+          </div>
+          <div class="stat-item reveal">
+            <strong class="count-up" data-target="7">0</strong>
+            <span>Grant Categories</span>
+          </div>
+          <div class="stat-item reveal">
+            <strong class="count-up" data-target="4">0</strong>
+            <span>Regions Supported</span>
+          </div>
+          <div class="stat-item reveal">
+            <strong class="count-up" data-target="98" data-suffix="%">0</strong>
+            <span>Applicant Satisfaction</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Where We Operate</span>
+          <h2>Proudly Serving Four Regions</h2>
+          <p>United Grant Support supports applicants across the following regions, each with grant programs tailored to local needs.</p>
+        </div>
+        <div class="grid grid-4">
+          <div class="card reveal" style="text-align:center;">
+            <div style="font-size:2.5rem; margin-bottom: 10px;">🇺🇸</div>
+            <h3>United States</h3>
+            <p>Assistance programs for families, retirees, and individuals across all 50 states.</p>
+          </div>
+          <div class="card reveal" style="text-align:center;">
+            <div style="font-size:2.5rem; margin-bottom: 10px;">🇬🇧</div>
+            <h3>United Kingdom</h3>
+            <p>Support for households facing rising living costs, energy bills, and medical needs.</p>
+          </div>
+          <div class="card reveal" style="text-align:center;">
+            <div style="font-size:2.5rem; margin-bottom: 10px;">🇪🇺</div>
+            <h3>Europe</h3>
+            <p>Financial assistance programs available to eligible applicants across EU member states.</p>
+          </div>
+          <div class="card reveal" style="text-align:center;">
+            <div style="font-size:2.5rem; margin-bottom: 10px;">🇨🇦</div>
+            <h3>Canada</h3>
+            <p>Grant programs supporting Canadian families, seniors, and individuals with disabilities.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-soft">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Ready to Take the Next Step?</h2>
+          <p>See which grant categories may be available to you, or begin your application today.</p>
+          <div class="hero-ctas">
+            <a href="#apply" class="btn btn-primary btn-lg">Apply for a Grant</a>
+            <a href="#programs" class="btn btn-outline btn-lg">View Grant Programs</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+<div id="programs" class="page-section">
+    <div class="page-subnav">
+      <div class="container">
+        <button type="button" class="page-back-btn" data-gsg-back aria-label="Go back to previous page">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          Back
+        </button>
+        <div class="breadcrumb"><a href="#home">Home</a><span class="sep">/</span><span class="current">Grant Programs</span></div>
+      </div>
+    </div>
+
+
+    <section class="page-header">
+      <div class="container">
+        <h1>Grant Programs</h1>
+        <p>Explore the financial assistance programs available through United Grant Support and find the one that fits your situation.</p>
+      </div>
+    </section>
+
+    <!-- Quick jump nav -->
+    <section style="padding: 32px 0;">
+      <div class="container">
+        <div class="badge-row" style="justify-content:center;">
+          <a href="#housing" class="badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg> Housing</a>
+          <a href="#utility" class="badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg> Utility Bills</a>
+          <a href="#medical" class="badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.29 1.51 4.04 3 5.5l7 7z"/></svg> Medical</a>
+          <a href="#disability" class="badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Disability</a>
+          <a href="#widow" class="badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 1 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> Widow Assistance</a>
+          <a href="#retirement" class="badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg> Retirement</a>
+          <a href="#emergency" class="badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg> Emergency</a>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top: 0;">
+      <div class="container">
+
+        <!-- Housing -->
+        <div id="housing" class="program-section">
+          <div class="program-block">
+            <div class="reveal">
+              <span class="amount-pill">Up to $20,000</span>
+              <h2>Housing Support Grant</h2>
+              <p>The Housing Support Grant helps individuals and families facing rent arrears, mortgage difficulties, eviction risk, or other housing-related emergencies. Funds can be used toward rent payments, mortgage assistance, relocation costs, or essential home repairs.</p>
+              <ul class="check-list">
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Rent and mortgage payment assistance</li>
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Support for those facing eviction or foreclosure</li>
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Relocation and essential home repair costs</li>
+              </ul>
+              <a href="#apply" class="btn btn-primary" data-purpose="Housing">Apply for Housing Support</a>
+            </div>
+            <div class="program-img reveal">
+              <img src="sss.jpg" alt="A modern family home representing housing support assistance">
+            </div>
+          </div>
+        </div>
+
+        <!-- Utility -->
+        <div id="utility" class="program-section">
+          <div class="program-block reverse">
+            <div class="reveal">
+              <span class="amount-pill">Up to $5,000</span>
+              <h2>Utility Bills Grant</h2>
+              <p>The Utility Bills Grant provides financial relief for households struggling to keep up with electricity, gas, water, and heating costs. This grant is especially helpful during seasonal periods of high energy use.</p>
+              <ul class="check-list">
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Electricity, gas, and water bill assistance</li>
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Heating and cooling cost support</li>
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Help avoiding service disconnection</li>
+              </ul>
+              <a href="#apply" class="btn btn-primary" data-purpose="Bills">Apply for Utility Bills Grant</a>
+            </div>
+            <div class="program-img reveal">
+              <img src="think.jpg" alt="A household kitchen representing utility bill assistance">
+            </div>
+          </div>
+        </div>
+
+        <!-- Medical -->
+        <div id="medical" class="program-section">
+          <div class="program-block">
+            <div class="reveal">
+              <span class="amount-pill">Up to $10,000</span>
+              <h2>Medical Assistance Grant</h2>
+              <p>The Medical Assistance Grant helps individuals and families manage the cost of medical treatment, prescriptions, dental care, and other healthcare-related expenses that aren't fully covered by insurance.</p>
+              <ul class="check-list">
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Help with treatment and hospital bills</li>
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Prescription medication cost support</li>
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Dental, vision, and specialist care assistance</li>
+              </ul>
+              <a href="#apply" class="btn btn-primary" data-purpose="Medical Expenses">Apply for Medical Assistance</a>
+            </div>
+            <div class="program-img reveal">
+              <img src="Hospital.jpg" alt="A healthcare professional consulting with a patient">
+            </div>
+          </div>
+        </div>
+
+        <!-- Disability -->
+        <div id="disability" class="program-section">
+          <div class="program-block reverse">
+            <div class="reveal">
+              <span class="amount-pill">Up to $10,000</span>
+              <h2>Disability Support Grant</h2>
+              <p>The Disability Support Grant provides financial assistance to individuals living with physical, sensory, intellectual, or mental health disabilities, helping ease the cost of daily living, mobility equipment, and home accessibility modifications.</p>
+              <ul class="check-list">
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Mobility aids and adaptive equipment</li>
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Home accessibility modifications</li>
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Daily living and care-related expenses</li>
+              </ul>
+              <a href="#apply" class="btn btn-primary" data-purpose="Disability Support">Apply for Disability Support</a>
+            </div>
+            <div class="program-img reveal">
+              <img src="Disable.jpg" alt="An accessible home environment representing disability support">
+            </div>
+          </div>
+        </div>
+
+        <!-- Widow -->
+        <div id="widow" class="program-section">
+          <div class="program-block">
+            <div class="reveal">
+              <span class="amount-pill">Up to $10,000</span>
+              <h2>Widow Assistance Grant</h2>
+              <p>The Widow Assistance Grant offers dedicated financial support to widows and widowers managing household expenses, funeral-related costs, and the financial transition that often follows the loss of a spouse.</p>
+              <ul class="check-list">
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Household expense support during transition</li>
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Assistance with outstanding bills and debts</li>
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Guidance through the application process</li>
+              </ul>
+              <a href="#apply" class="btn btn-primary" data-purpose="Widow Assistance">Apply for Widow Assistance</a>
+            </div>
+            <div class="program-img reveal">
+              <img src="Widow.jpg" alt="A peaceful home setting representing widow assistance support">
+            </div>
+          </div>
+        </div>
+
+        <!-- Retirement -->
+        <div id="retirement" class="program-section">
+          <div class="program-block reverse">
+            <div class="reveal">
+              <span class="amount-pill">Up to $10,000</span>
+              <h2>Retirement Support Grant</h2>
+              <p>The Retirement Support Grant provides supplemental financial assistance to retirees managing rising living costs on a fixed income, helping cover essential expenses such as housing, healthcare, and utilities.</p>
+              <ul class="check-list">
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Supplemental income support for retirees</li>
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Help with essential living expenses</li>
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Assistance navigating fixed-income budgeting</li>
+              </ul>
+              <a href="#apply" class="btn btn-primary" data-purpose="Retirement Support">Apply for Retirement Support</a>
+            </div>
+            <div class="program-img reveal">
+              <img src="Retirement.jpg" alt="A senior couple reviewing their retirement finances at home">
+            </div>
+          </div>
+        </div>
+
+        <!-- Emergency -->
+        <div id="emergency" class="program-section">
+          <div class="program-block">
+            <div class="reveal">
+              <span class="amount-pill">Up to $20,000</span>
+              <h2>Emergency Financial Assistance Grant</h2>
+              <p>The Emergency Financial Assistance Grant is designed for urgent, unexpected hardships — job loss, sudden medical emergencies, natural disasters, or other crises that require immediate financial support.</p>
+              <ul class="check-list">
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Rapid-response financial relief</li>
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Support following job loss or sudden hardship</li>
+                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Assistance for disaster-related emergencies</li>
+              </ul>
+              <a href="#apply" class="btn btn-primary" data-purpose="Emergency Needs">Apply for Emergency Assistance</a>
+            </div>
+            <div class="program-img reveal">
+              <img src="LLL.jpg" alt="A family receiving urgent financial assistance support">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section-soft">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Found a Grant That Fits Your Situation?</h2>
+          <p>Start your application today — it only takes a few minutes, and our team is here to support you every step of the way.</p>
+          <div class="hero-ctas">
+            <a href="#apply" class="btn btn-primary btn-lg">Apply Now</a>
+            <a href="#eligibility" class="btn btn-outline btn-lg">Check Eligibility First</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+<div id="eligibility" class="page-section">
+    <div class="page-subnav">
+      <div class="container">
+        <button type="button" class="page-back-btn" data-gsg-back aria-label="Go back to previous page">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          Back
+        </button>
+        <div class="breadcrumb"><a href="#home">Home</a><span class="sep">/</span><span class="current">Eligibility</span></div>
+      </div>
+    </div>
+
+
+    <!-- ============ PAGE HEADER ============ -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Check Your Eligibility</h1>
+        <p>Answer a couple of quick questions to get a sense of which United Grant Support programs may be a good fit for you.</p>
+      </div>
+    </section>
+
+    <!-- ============ ELIGIBILITY CHECKER ============ -->
+    <section>
+      <div class="container">
+        <div class="eligibility-box reveal" style="max-width: 720px; margin: 0 auto;">
+          <h3>Quick Eligibility Checker</h3>
+          <p>This quick check gives general guidance only. A full review of your application is required to confirm eligibility for any UGS grant program.</p>
+          <form id="eligibilityForm" novalidate>
+            <div class="form-row">
+              <label for="eligCountry">Where do you live? <span class="req">*</span></label>
+              <select id="eligCountry" name="country" required>
+                <option value="">Select your country</option>
+                <option value="USA">United States</option>
+                <option value="UK">United Kingdom</option>
+                <option value="Europe">Europe (EU)</option>
+                <option value="Canada">Canada</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="eligSituation">Which best describes your current situation? <span class="req">*</span></label>
+              <select id="eligSituation" name="situation" required>
+                <option value="">Select your situation</option>
+                <option value="bills">Struggling to pay household bills or utilities</option>
+                <option value="housing">Need help with rent, mortgage, or housing costs</option>
+                <option value="medical">Facing medical or healthcare expenses</option>
+                <option value="disability">Living with a disability and need support</option>
+                <option value="widow">Recently lost a spouse or partner</option>
+                <option value="retirement">Retired or nearing retirement and need support</option>
+                <option value="emergency">Dealing with an unexpected financial emergency</option>
+                <option value="other">Other financial hardship</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Check Eligibility</button>
+            <div id="eligibilityResult" class="eligibility-result" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GENERAL ELIGIBILITY CRITERIA ============ -->
+    <section class="section-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">General Guidelines</span>
+          <h2>Who Can Apply?</h2>
+          <p>While each grant category has its own focus, most applicants who meet the general criteria below are encouraged to apply.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3>Resident of USA, UK, Europe, or Canada</h3>
+            <p>Applicants must currently reside in the United States, United Kingdom, a European Union country, or Canada.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>
+            </div>
+            <h3>18 Years of Age or Older</h3>
+            <p>Applicants should be at least 18 years old at the time of application.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l2-2 4 4L19 4l2 2-12 12z"/></svg>
+            </div>
+            <h3>Demonstrated Financial Need</h3>
+            <p>Applicants experiencing financial hardship related to bills, housing, healthcare, disability, retirement, or loss of a spouse.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            </div>
+            <h3>Valid Contact Information</h3>
+            <p>A working email address and phone number are needed so our team can follow up regarding your application status.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-1"/><path d="M16 12h6m-3-3v6"/></svg>
+            </div>
+            <h3>Accurate Personal Information</h3>
+            <p>All information provided in the application should be true and accurate to the best of the applicant's knowledge.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg>
+            </div>
+            <h3>Open to Review</h3>
+            <p>Willingness to provide any additional information our review team may request to verify eligibility.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ELIGIBILITY BY CATEGORY ============ -->
+    <section>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">By Category</span>
+          <h2>Eligibility at a Glance</h2>
+          <p>A quick overview of who each grant category is generally designed to help. Visit Grant Programs for full details.</p>
+        </div>
+        <div class="accordion" style="max-width:800px; margin:0 auto;">
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Housing Support Grant
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>Designed for individuals and families struggling with rent, mortgage payments, or facing eviction or foreclosure risk. Applicants should be able to describe their current housing situation and the support needed.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Utility Bills Grant
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>For households having difficulty keeping up with electricity, gas, water, or heating bills, especially during high-cost seasons.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Medical Assistance Grant
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>For individuals facing medical bills, treatment costs, prescription expenses, or other healthcare-related financial burdens not fully covered by insurance.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Disability Support Grant
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>For individuals living with a disability who need financial support for daily living costs, mobility equipment, home modifications, or care services.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Widow Assistance Grant
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>For individuals who have recently lost a spouse or partner and need support adjusting to new financial circumstances.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Retirement Support Grant
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>For retirees and individuals nearing retirement age who need additional financial support to cover living expenses.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Emergency Financial Assistance Grant
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>For individuals and families facing sudden, unexpected financial hardship such as job loss, natural disasters, or urgent essential expenses.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="section-soft">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Think You Might Qualify?</h2>
+          <p>Take the next step. Our application takes just a few minutes to complete, and there's no cost to apply.</p>
+          <div class="hero-ctas">
+            <a href="#apply" class="btn btn-primary btn-lg">Apply for a Grant</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+<div id="apply" class="page-section">
+    <div class="page-subnav">
+      <div class="container">
+        <button type="button" class="page-back-btn" data-gsg-back aria-label="Go back to previous page">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          Back
+        </button>
+        <div class="breadcrumb"><a href="#home">Home</a><span class="sep">/</span><span class="current">Apply for Grant</span></div>
+      </div>
+    </div>
+
+
+    <!-- ============ PAGE HEADER ============ -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Apply for a Grant</h1>
+        <p>Complete the form below to submit your application. It takes just a few minutes, and there is no cost to apply.</p>
+      </div>
+    </section>
+
+    <!-- ============ APPLICATION FORM ============ -->
+    <section>
+      <div class="container">
+        <div class="form-card reveal" style="max-width: 880px; margin: 0 auto;">
+
+          <!-- Success Message (hidden until submission) -->
+          <div id="formSuccess" class="form-success">
+            <div class="icon-circle" style="background: linear-gradient(145deg, var(--success), #2ea861);">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+            </div>
+            <h2>Application Submitted Successfully!</h2>
+            <p>Thank you for applying for United Grant Support (UGS).</p>
+            <p>Your application has been received and is currently under review.</p>
+            <p>Please continue checking your email and phone for updates. A member of our team will contact you regarding the status of your grant application and any additional information that may be required.</p>
+            <p><strong>Thank you for choosing United Grant Support.</strong></p>
+            <div style="margin-top: 24px;">
+              <a href="#home" class="btn btn-primary">Return to Home</a>
+            </div>
+          </div>
+
+          <!-- Grant Application Form -->
+          <form id="grantApplicationForm" action="https://formspree.io/f/mvzndrda" method="POST" novalidate>
+            <!-- 
+              IMPORTANT: Replace "YOUR_FORM_ID" above with your actual Formspree form ID.
+              Sign up at https://formspree.io, create a new form, and copy the endpoint URL it gives you.
+            -->
+            <input type="hidden" name="_subject" value="New Grant Application - United Grant Support">
+
+            <h3 style="margin-bottom: 6px;">Personal Information</h3>
+            <p style="color: var(--gray-600); margin-bottom: 24px;">Please provide your details exactly as they appear on your official identification.</p>
+
+            <div class="form-grid">
+              <div class="form-row">
+                <label for="fullName">Full Name <span class="req">*</span></label>
+                <input type="text" id="fullName" name="fullName" placeholder="e.g. John A. Smith" autocomplete="name" required>
+                <div class="error-message" id="fullNameError"></div>
+              </div>
+              <div class="form-row">
+                <label for="dob">Date of Birth <span class="req">*</span></label>
+                <input type="date" id="dob" name="dob" autocomplete="bday" required>
+                <div class="error-message" id="dobError"></div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="homeAddress">Home Address <span class="req">*</span><span class="hint">Include street, city, state/province or county, postal code, and country.</span></label>
+              <input type="text" id="homeAddress" name="homeAddress" placeholder="e.g. 123 Main Street, Springfield, IL 62704, USA" autocomplete="street-address" required>
+              <div class="error-message" id="homeAddressError"></div>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-row">
+                <label for="email">Email Address <span class="req">*</span></label>
+                <input type="email" id="email" name="email" placeholder="e.g. john.smith@example.com" autocomplete="email" required>
+                <div class="error-message" id="emailError"></div>
+              </div>
+              <div class="form-row">
+                <label for="phone">Phone Number <span class="req">*</span><span class="hint">Include your country code, e.g. +1, +44.</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="e.g. +1 (555) 123-4567" autocomplete="tel" required>
+                <div class="error-message" id="phoneError"></div>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-row">
+                <label for="gender">Gender <span class="req">*</span></label>
+                <select id="gender" name="gender" required>
+                  <option value="">Select an option</option>
+                  <option value="Female">Female</option>
+                  <option value="Male">Male</option>
+                  <option value="Non-binary">Non-binary</option>
+                  <option value="Prefer not to say">Prefer not to say</option>
+                </select>
+                <div class="error-message" id="genderError"></div>
+              </div>
+              <div class="form-row">
+                <label for="occupation">Occupation <span class="req">*</span></label>
+                <input type="text" id="occupation" name="occupation" placeholder="e.g. Retired, Unemployed, Caregiver, Nurse" autocomplete="organization-title" required>
+                <div class="error-message" id="occupationError"></div>
+              </div>
+            </div>
+
+            <hr style="border: none; border-top: 1px solid var(--gray-100); margin: 32px 0;">
+
+            <h3 style="margin-bottom: 6px;">Grant Details</h3>
+            <p style="color: var(--gray-600); margin-bottom: 24px;">Tell us how much support you need and what it is for.</p>
+
+            <div class="form-row">
+              <label>Grant Amount Needed <span class="req">*</span><span class="hint">Select the amount that best matches your need. Choose "Custom Amount" to enter a different figure.</span></label>
+              <div class="amount-grid">
+                <div class="amount-option">
+                  <input type="radio" id="amount500" name="grant_amount" value="$500">
+                  <label for="amount500">$1,000</label>
+                </div>
+                <div class="amount-option">
+                  <input type="radio" id="amount1000" name="grant_amount" value="$1,000">
+                  <label for="amount1000">$5,000</label>
+                </div>
+                <div class="amount-option">
+                  <input type="radio" id="amount2500" name="grant_amount" value="$2,500">
+                  <label for="amount2500">$10,000</label>
+                </div>
+                <div class="amount-option">
+                  <input type="radio" id="amount5000" name="grant_amount" value="$5,000">
+                  <label for="amount5000">$20,000</label>
+                </div>
+                <div class="amount-option">
+                  <input type="radio" id="amount10000" name="grant_amount" value="$10,000">
+                  <label for="amount10000">$50,000</label>
+                </div>
+                <div class="amount-option">
+                  <input type="radio" id="amount20000" name="grant_amount" value="$20,000">
+                  <label for="amount20000">$100,000</label>
+                </div>
+                <div class="amount-option">
+                  <input type="radio" id="amountCustom" name="grant_amount" value="Custom Amount">
+                  <label for="amountCustom">Custom Amount</label>
+                </div>
+              </div>
+              <div class="error-message" id="grantAmountError">Please select a grant amount.</div>
+              <div id="customAmountWrap">
+                <label for="customAmount">Enter Custom Amount (USD) <span class="req">*</span></label>
+                <input type="number" id="customAmount" name="customAmount" min="1" step="1" placeholder="e.g. 7500">
+                <div class="error-message" id="customAmountError"></div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="grantPurpose">Purpose of Grant <span class="req">*</span></label>
+              <select id="grantPurpose" name="grantPurpose" required>
+                <option value="">Select the purpose of your grant</option>
+                <option value="Bills">Bills</option>
+                <option value="Housing">Housing</option>
+                <option value="Medical Expenses">Medical Expenses</option>
+                <option value="Disability Support">Disability Support</option>
+                <option value="Retirement Support">Retirement Support</option>
+                <option value="Widow Assistance">Widow Assistance</option>
+                <option value="Emergency Needs">Emergency Needs</option>
+                <option value="Other">Other</option>
+              </select>
+              <div class="error-message" id="grantPurposeError"></div>
+            </div>
+
+            <div class="form-row">
+              <label>Preferred Payment Method <span class="req">*</span></label>
+              <div class="payment-grid">
+                <div class="payment-option">
+                  <input type="radio" id="paymentBank" name="payment_method" value="Direct Bank Transfer (ACH)">
+                  <label for="paymentBank">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M4 18h16M5 9h14M3 9l9-6 9 6M6 9v9M10 9v9M14 9v9M18 9v9"/></svg>
+                    Direct Bank Transfer (ACH)
+                  </label>
+                </div>
+                <div class="payment-option">
+                  <input type="radio" id="paymentCheck" name="payment_method" value="Check mailed">
+                  <label for="paymentCheck">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg>
+                    Check mailed
+                  </label>
+                </div>
+                <div class="payment-option">
+                  <input type="radio" id="paymentPrepaidCard" name="payment_method" value="Prepaid Debit Card">
+                  <label for="paymentPrepaidCard">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M6 15h4"/></svg>
+                    Prepaid Debit Card
+                  </label>
+                </div>
+                <div class="payment-option">
+                  <input type="radio" id="paymentMobile" name="payment_method" value="Mobile Deposit">
+                  <label for="paymentMobile">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>
+                    Mobile Deposit
+                  </label>
+                </div>
+              </div>
+              <div class="error-message" id="paymentMethodError">Please select a preferred payment method.</div>
+
+            </div>
+
+            <div class="form-row">
+              <label for="additionalInfo">Additional Information <span class="req">*</span><span class="hint">Tell us about your situation and why you're applying. The more detail you provide, the better we can assist you.</span></label>
+              <textarea id="additionalInfo" name="additionalInfo" rows="6" placeholder="Please describe your current circumstances and how this grant would help you..." required></textarea>
+              <div class="error-message" id="additionalInfoError"></div>
+            </div>
+
+            <div style="background: var(--soft-gray); border-radius: var(--radius-sm); padding: 16px 20px; margin-bottom: 24px; font-size: 0.9rem; color: var(--gray-600); display: flex; gap: 12px; align-items: flex-start;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--deep-blue)" stroke-width="2" style="flex-shrink:0; margin-top:2px;"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+              <span>By submitting this application, you confirm that the information provided is accurate to the best of your knowledge. There is no fee to apply, and submission does not guarantee approval. All applications are subject to review.</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Submit Application</button>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRUST STRIP ============ -->
+    <section class="section-soft">
+      <div class="container">
+        <div class="grid grid-3">
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3>Secure Submission</h3>
+            <p>Your information is submitted securely and handled with strict confidentiality.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h3>Free to Apply</h3>
+            <p>There is never a fee to submit an application through United Grant Support.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3>What Happens Next?</h3>
+            <p>Our team will review your application and follow up by email or phone with updates and next steps.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+<div id="faq" class="page-section">
+    <div class="page-subnav">
+      <div class="container">
+        <button type="button" class="page-back-btn" data-gsg-back aria-label="Go back to previous page">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          Back
+        </button>
+        <div class="breadcrumb"><a href="#home">Home</a><span class="sep">/</span><span class="current">FAQ</span></div>
+      </div>
+    </div>
+
+
+    <!-- ============ PAGE HEADER ============ -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Frequently Asked Questions</h1>
+        <p>Find answers to the most common questions about United Grant Support, our application process, and what to expect.</p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ: GENERAL ============ -->
+    <section>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">General</span>
+          <h2>About UGS &amp; Eligibility</h2>
+        </div>
+        <div class="accordion" style="max-width:800px; margin:0 auto;">
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              What is United Grant Support (UGS)?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>United Grant Support (UGS) is an assistance and information platform that helps individuals and families across the USA, UK, Europe, and Canada access financial support programs for bills, housing, medical expenses, disability, retirement, widow assistance, and emergency needs.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Is UGS affiliated with a government agency?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>No. UGS is an independent assistance and information platform and is not affiliated with, operated by, or endorsed by any government agency. We help connect applicants with grant and assistance programs that may be available to them.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Who is eligible to apply for a UGS grant?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>Eligibility varies by grant category, but generally includes individuals and families in the USA, UK, Europe, and Canada who are 18 or older and facing financial hardship related to bills, housing, medical costs, disability, retirement, or the loss of a spouse. Visit our Eligibility page to check your situation.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Can I apply if I live outside the USA, UK, Europe, or Canada?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>Our current programs are designed for residents of the USA, UK, European Union countries, and Canada. If you live outside these regions, please contact our team to discuss what options may be available to you.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Can I apply for more than one grant category?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>Yes. If your situation involves more than one type of need (for example, both medical expenses and housing support), please describe all relevant details in the "Additional Information" section of your application so our team can review your full circumstances.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ: APPLICATION PROCESS ============ -->
+    <section class="section-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Applying</span>
+          <h2>The Application Process</h2>
+        </div>
+        <div class="accordion" style="max-width:800px; margin:0 auto;">
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Is there a fee to apply?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>No. Submitting an application through United Grant Support is completely free.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              How long does the application take to complete?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>Most applicants complete the form in under 10 minutes. You'll need basic personal information, your address, contact details, and a short description of your situation.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              What information do I need to provide?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>You'll be asked for your full name, home address, date of birth, email address, phone number, gender, occupation, the grant amount you need, the purpose of the grant, your preferred payment method, and additional details about your situation.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              How long does the review process take?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>Our team reviews applications as quickly as possible. Once submitted, you'll receive a confirmation, and a member of our team will follow up by email or phone with updates on your application status. Review times can vary depending on application volume.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              How will I be contacted about my application?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>Our team will reach out using the email address and phone number you provide on your application. Please make sure both are accurate and that you check them regularly, including spam or junk folders.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Can I edit my application after submitting it?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>If you need to update any information after submitting your application, please contact our support team with your name and the email address used on the application, and we'll assist you.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Can someone help me complete the application on my behalf?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>Yes. A family member, caregiver, or trusted friend can help you fill out and submit the application form, as long as the information provided is accurate.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ: FUNDING & PAYMENTS ============ -->
+    <section>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Funding</span>
+          <h2>Grant Amounts &amp; Payments</h2>
+        </div>
+        <div class="accordion" style="max-width:800px; margin:0 auto;">
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              How much can I apply for?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>Applicants can request from $1,000 up to $100,000, or enter a custom amount based on their specific needs. The amount awarded, if any, is determined during the review process based on your situation and the program's guidelines.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              What payment methods are available for receiving funds?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>Approved applicants can choose to receive funds via direct bank transfer (ACH), check mailed, prepaid debit card, or mobile deposit, depending on what is available in their region.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Does requesting a higher amount improve my chances?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>No. We recommend requesting an amount that genuinely reflects your need. Applications are reviewed based on the details provided about your situation, not solely on the amount requested.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Are grants taxable?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>Tax treatment of financial assistance can vary depending on your country and individual circumstances. We recommend speaking with a qualified tax professional in your region for guidance specific to your situation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ: PRIVACY & SECURITY ============ -->
+    <section class="section-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Privacy &amp; Security</span>
+          <h2>Your Information</h2>
+        </div>
+        <div class="accordion" style="max-width:800px; margin:0 auto;">
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Is my personal information kept confidential?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>Yes. Your personal and financial information is handled with strict confidentiality and used only for the purpose of reviewing and processing your application. See our Privacy Policy for full details.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              Will UGS ever ask me for my bank login or card PIN?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>No. We will never ask for sensitive details such as online banking passwords, PINs, or one-time passcodes. If anyone contacts you claiming to represent UGS and asks for this information, please do not share it and contact our support team immediately.</p>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-question" aria-expanded="false">
+              How do I report suspicious activity related to UGS?
+              <span class="icon-plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-answer">
+              <p>If you receive a suspicious message claiming to be from UGS, please reach out to us directly through the contact details on our Contact page so we can look into it.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section>
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Still Have Questions?</h2>
+          <p>Our support team is happy to help. Reach out to us, or get started with your application today.</p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary btn-lg">Contact Us</a>
+            <a href="#apply" class="btn btn-outline btn-lg">Apply for a Grant</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+<div id="contact" class="page-section">
+    <div class="page-subnav">
+      <div class="container">
+        <button type="button" class="page-back-btn" data-gsg-back aria-label="Go back to previous page">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          Back
+        </button>
+        <div class="breadcrumb"><a href="#home">Home</a><span class="sep">/</span><span class="current">Contact</span></div>
+      </div>
+    </div>
+
+
+    <!-- ============ PAGE HEADER ============ -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Have a question about eligibility, your application, or anything else? We're here to help.</p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT FORM + INFO ============ -->
+    <section>
+      <div class="container">
+        <div class="grid grid-2" style="gap: 40px; align-items: flex-start;">
+
+          <!-- Contact Form -->
+          <div class="form-card reveal">
+
+            <div id="contactSuccess" class="form-success">
+              <div class="icon-circle" style="background: linear-gradient(145deg, var(--success), #2ea861);">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+              </div>
+              <h2>Message Sent!</h2>
+              <p>Thank you for reaching out to United Grant Support. Our team has received your message and will respond as soon as possible.</p>
+            </div>
+
+            <form id="contactForm" action="https://formspree.io/f/mvzndrda" method="POST" novalidate>
+              <!-- 
+                IMPORTANT: Replace "YOUR_FORM_ID" above with your actual Formspree form ID.
+                You can use the same Formspree form as the application page, or create a separate one for general inquiries.
+              -->
+              <input type="hidden" name="_subject" value="New Contact Message - United Grant Support">
+
+              <h3 style="margin-bottom: 6px;">Send Us a Message</h3>
+              <p style="color: var(--gray-600); margin-bottom: 24px;">Fill out the form below and our team will get back to you as soon as possible.</p>
+
+              <div class="form-grid">
+                <div class="form-row">
+                  <label for="contactName">Full Name <span class="req">*</span></label>
+                  <input type="text" id="contactName" name="name" placeholder="Your name" autocomplete="name" required>
+                  <div class="error-message" id="contactNameError"></div>
+                </div>
+                <div class="form-row">
+                  <label for="contactEmail">Email Address <span class="req">*</span></label>
+                  <input type="email" id="contactEmail" name="email" placeholder="you@example.com" autocomplete="email" required>
+                  <div class="error-message" id="contactEmailError"></div>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <label for="contactSubject">Subject <span class="req">*</span></label>
+                <input type="text" id="contactSubject" name="subject" placeholder="e.g. Question about my application" required>
+                <div class="error-message" id="contactSubjectError"></div>
+              </div>
+
+              <div class="form-row">
+                <label for="contactMessage">Message <span class="req">*</span></label>
+                <textarea id="contactMessage" name="message" rows="6" placeholder="How can we help you?" required></textarea>
+                <div class="error-message" id="contactMessageError"></div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Send Message</button>
+            </form>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="reveal">
+            <div class="eligibility-box" style="margin-bottom: 24px;">
+              <h3>Get in Touch</h3>
+              <p>Our support team is available to answer questions about eligibility, the application process, and the status of your application.</p>
+              <ul class="footer-contact" style="margin-top: 20px;">
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--deep-blue)" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span style="color: var(--gray-800);">3 Liberty Avenue, Suite 400<br>Washington, DC 20001, USA</span>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--deep-blue)" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <span style="color: var(--gray-800);">1-800-555-0199 (Toll-Free)</span>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--deep-blue)" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+                  <span style="color: var(--gray-800);">Info@unitedgrantsupport.org</span>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--deep-blue)" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                  <span style="color: var(--gray-800);">Monday – Friday: 8:00 AM – 8:00 PM (EST)<br>Saturday: 9:00 AM – 4:00 PM (EST)</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="card" style="background: var(--soft-gray); border: 1px solid var(--gray-100);">
+              <div class="icon-circle gold">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h3>A Note on Safety</h3>
+              <p>UGS will never ask for your bank login, card PIN, If you receive a suspicious message claiming to be from us, please contact our team directly using the details above.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="section-soft">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Ready to Get Started?</h2>
+          <p>If you haven't already, take the first step toward the financial support you need.</p>
+          <div class="hero-ctas">
+            <a href="#apply" class="btn btn-primary btn-lg">Apply for a Grant</a>
+            <a href="#eligibility" class="btn btn-outline btn-lg">Check Eligibility</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+<div id="privacy-policy" class="page-section">
+    <div class="page-subnav">
+      <div class="container">
+        <button type="button" class="page-back-btn" data-gsg-back aria-label="Go back to previous page">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          Back
+        </button>
+        <div class="breadcrumb"><a href="#home">Home</a><span class="sep">/</span><span class="current">Privacy Policy</span></div>
+      </div>
+    </div>
+
+
+    <!-- ============ PAGE HEADER ============ -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Privacy Policy</h1>
+        <p>Your privacy matters to us. This policy explains how United Grant Support collects, uses, and protects your information.</p>
+      </div>
+    </section>
+
+    <!-- ============ POLICY CONTENT ============ -->
+    <section>
+      <div class="container" style="max-width: 860px;">
+        <span class="legal-updated">Last Updated: January 1, 2026</span>
+        <div class="legal-content">
+
+          <h2>1. Introduction</h2>
+          <p>United Grant Support ("UGS", "we", "us", or "our") is committed to protecting the privacy of individuals who use our website and submit information through our application and contact forms. This Privacy Policy explains what information we collect, how we use it, and the choices available to you.</p>
+          <p>By using this website and submitting an application or contact form, you agree to the collection and use of information in accordance with this policy.</p>
+
+          <h2>2. Information We Collect</h2>
+          <p>When you complete a grant application or contact form, we may collect the following types of information:</p>
+          <ul>
+            <li>Full name, date of birth, and gender</li>
+            <li>Home address and country of residence</li>
+            <li>Email address and phone number</li>
+            <li>Occupation</li>
+            <li>Information about the grant amount requested, the purpose of the grant, and your preferred payment method</li>
+            <li>Any additional details you choose to share about your situation</li>
+          </ul>
+          <p>We may also automatically collect limited technical information, such as browser type and general usage data, to help us maintain and improve the website.</p>
+
+          <h2>3. How We Use Your Information</h2>
+          <table class="policy-table">
+            <thead>
+              <tr>
+                <th>Purpose</th>
+                <th>Description</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Application Review</td>
+                <td>To review and process your grant application and determine potential eligibility for available programs.</td>
+              </tr>
+              <tr>
+                <td>Communication</td>
+                <td>To contact you by email or phone regarding the status of your application or to request additional information.</td>
+              </tr>
+              <tr>
+                <td>Customer Support</td>
+                <td>To respond to questions or messages submitted through our contact form.</td>
+              </tr>
+              <tr>
+                <td>Website Improvement</td>
+                <td>To understand how our website is used and to improve its content, functionality, and performance.</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h2>4. How We Share Your Information</h2>
+          <p>We do not sell your personal information. Information submitted through our forms is processed, a third-party form-handling service, which delivers form submissions to our team. We may also share information with trusted service providers who assist us in operating our website, but only to the extent necessary for them to perform those services.</p>
+          <p>We may disclose information if required to do so by law, or to protect the rights, property, or safety of UGS, our users, or others.</p>
+
+          <h2>5. Data Retention</h2>
+          <p>We retain personal information only for as long as necessary to fulfill the purposes described in this policy, including to review your application, respond to inquiries, and comply with legal obligations.</p>
+
+          <h2>6. Your Rights and Choices</h2>
+          <p>Depending on your country of residence (including rights available under regulations such as the GDPR for residents of the UK and EU, and applicable state laws in the USA and Canada), you may have the right to:</p>
+          <ul>
+            <li>Request access to the personal information we hold about you</li>
+            <li>Request correction of inaccurate or incomplete information</li>
+            <li>Request deletion of your personal information, subject to legal and operational requirements</li>
+            <li>Object to or restrict certain processing of your information</li>
+          </ul>
+          <p>To exercise any of these rights, please contact us using the details on our Contact page.</p>
+
+          <h2>7. Data Security</h2>
+          <p>We take reasonable administrative and technical measures to protect the information you provide from unauthorized access, disclosure, alteration, or destruction. However, no method of transmission over the internet is completely secure, and we cannot guarantee absolute security.</p>
+
+          <h2>8. Children's Privacy</h2>
+          <p>Our website and services are intended for individuals who are 18 years of age or older. We do not knowingly collect personal information from children.</p>
+
+          <h2>9. Cookies and Tracking</h2>
+          <p>Our website may use basic cookies or similar technologies to support core functionality and to understand general usage patterns. You can control cookies through your browser settings, though disabling cookies may affect certain features of the site.</p>
+
+          <h2>10. Changes to This Policy</h2>
+          <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last Updated" date. We encourage you to review this policy periodically.</p>
+
+          <h2>11. Contact Us</h2>
+          <p>If you have any questions about this Privacy Policy or how your information is handled, please contact us through our Contact page or at Info@unitedgrantsupport.org.</p>
+
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+<div id="terms-of-service" class="page-section">
+    <div class="page-subnav">
+      <div class="container">
+        <button type="button" class="page-back-btn" data-gsg-back aria-label="Go back to previous page">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          Back
+        </button>
+        <div class="breadcrumb"><a href="#home">Home</a><span class="sep">/</span><span class="current">Terms of Service</span></div>
+      </div>
+    </div>
+
+
+    <!-- ============ PAGE HEADER ============ -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Terms of Service</h1>
+        <p>Please read these terms carefully before using the United Grant Support website or submitting an application.</p>
+      </div>
+    </section>
+
+    <!-- ============ TERMS CONTENT ============ -->
+    <section>
+      <div class="container" style="max-width: 860px;">
+        <span class="legal-updated">Last Updated: January 1, 2026</span>
+        <div class="legal-content">
+
+          <h2>1. Acceptance of Terms</h2>
+          <p>By accessing or using the United Grant Support ("UGS", "we", "us", or "our") website, including by submitting a grant application or contact form, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use this website.</p>
+
+          <h2>2. About Our Service</h2>
+          <p>UGS is an independent assistance and information platform that helps individuals and families across the USA, UK, Europe, and Canada learn about and apply for financial assistance programs related to bills, housing, medical expenses, disability, retirement, widow assistance, and emergency needs.</p>
+          <p>UGS is not a government agency and is not affiliated with, operated by, or endorsed by any government agency. We do not guarantee approval, funding, or any specific outcome for any application submitted through this website.</p>
+
+          <h2>3. Eligibility</h2>
+          <p>To use this website and submit an application, you must be at least 18 years of age and a resident of the United States, United Kingdom, a European Union country, or Canada. By submitting an application, you represent that you meet these requirements.</p>
+
+          <h2>4. No Cost to Apply</h2>
+          <p>There is no fee to submit an application through UGS. We will never ask applicants to pay an upfront fee, processing charge, or any payment in order to apply for or receive a grant. If anyone contacts you requesting payment in connection with a UGS application, please do not respond and contact us immediately.</p>
+
+          <h2>5. Accuracy of Information</h2>
+          <p>You agree to provide accurate, current, and complete information when completing any form on this website, including your name, address, date of birth, contact details, and information about your financial situation. Providing false or misleading information may result in your application being rejected.</p>
+
+          <h2>6. Application Review and Decisions</h2>
+          <p>All applications submitted through UGS are subject to review. Submitting an application does not guarantee that you will receive a grant or any specific amount of funding. Our team will contact you by email or phone regarding the status of your application.</p>
+          <table class="policy-table">
+            <thead>
+              <tr>
+                <th>Step</th>
+                <th>What to Expect</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Submission</td>
+                <td>You complete and submit the application form with accurate personal and financial information.</td>
+              </tr>
+              <tr>
+                <td>Review</td>
+                <td>Our team reviews the information provided to assess potential eligibility for available programs.</td>
+              </tr>
+              <tr>
+                <td>Follow-Up</td>
+                <td>We contact you by email or phone with updates, and may request additional information if needed.</td>
+              </tr>
+              <tr>
+                <td>Outcome</td>
+                <td>You are notified of the outcome of your application and, where applicable, next steps for receiving funds.</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h2>7. Use of the Website</h2>
+          <p>You agree to use this website only for lawful purposes and in accordance with these Terms. You agree not to:</p>
+          <ul>
+            <li>Submit false, fraudulent, or misleading information on any form</li>
+            <li>Submit multiple duplicate applications with the intent to abuse the program</li>
+            <li>Attempt to gain unauthorized access to any part of the website or its systems</li>
+            <li>Use the website in any way that could damage, disable, or impair its operation</li>
+          </ul>
+
+          <h2>8. Third-Party Services</h2>
+          <p>This website will never sell your information to the third-party, to process form submissions. Your use of this website is also subject to the applicable terms and privacy practices of these third-party providers in connection with the processing of your submissions.</p>
+
+          <h2>9. Intellectual Property</h2>
+          <p>All content on this website, including text, graphics, logos, and design elements, is the property of UGS or its licensors and is protected by applicable intellectual property laws. You may not copy, reproduce, or distribute any part of this website without prior written permission.</p>
+
+          <h2>10. Disclaimer of Warranties</h2>
+          <p>This website and its content are provided on an "as is" and "as available" basis without warranties of any kind, either express or implied. UGS does not warrant that the website will be uninterrupted, error-free, or that any application will result in approval or funding.</p>
+
+          <h2>11. Limitation of Liability</h2>
+          <p>To the fullest extent permitted by law, UGS shall not be liable for any indirect, incidental, special, or consequential damages arising out of or in connection with your use of this website or any application submitted through it.</p>
+
+          <h2>12. Changes to These Terms</h2>
+          <p>We may update these Terms of Service from time to time. Any changes will be posted on this page with an updated "Last Updated" date. Continued use of the website after changes are posted constitutes acceptance of the updated terms.</p>
+
+          <h2>13. Governing Law</h2>
+          <p>These Terms shall be governed by and interpreted in accordance with the laws applicable in the jurisdiction in which UGS operates, without regard to conflict of law principles, except where local consumer protection laws in your country of residence provide otherwise.</p>
+
+          <h2>14. Contact Us</h2>
+          <p>If you have any questions about these Terms of Service, please contact us through our Contact page or at Info@unitedgrantsupport.org.</p>
+
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  </main>
+
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand">
+            <span class="crest" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </span>
+            <span class="brand-text">United Grant Support</span>
+          </a>
+          <p>Helping individuals and families across the USA, UK, Europe, and Canada access the financial support they need.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.5 9.87v-6.98H7.9V12h2.6V9.8c0-2.56 1.53-3.97 3.86-3.97 1.12 0 2.29.2 2.29.2v2.5h-1.29c-1.27 0-1.67.79-1.67 1.6V12h2.84l-.45 2.89h-2.39v6.98A10 10 0 0 0 22 12z"/></svg></a>
+            <a href="#" aria-label="Twitter / X"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.2 8.2L23 22h-6.6l-5.2-6.8L5.2 22H2l7.7-8.8L1.5 2h6.8l4.7 6.2L18.9 2z"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0H5a5 5 0 0 0-5 5v14a5 5 0 0 0 5 5h14a5 5 0 0 0 5-5V5a5 5 0 0 0-5-5zM8 19H5V9h3zM6.5 7.7A1.7 1.7 0 1 1 6.5 4.3a1.7 1.7 0 0 1 0 3.4zM20 19h-3v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V19h-3V9h2.9v1.3h.04c.4-.8 1.4-1.7 3-1.7 3.2 0 3.76 2.1 3.76 4.8z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.25.07 1.62.07 4.81 0 3.2 0 3.56-.07 4.81-.15 3.23-1.66 4.77-4.92 4.92-1.25.06-1.65.07-4.85.07-3.2 0-3.6 0-4.85-.07-3.26-.15-4.77-1.69-4.92-4.92-.06-1.25-.07-1.61-.07-4.81 0-3.19 0-3.56.07-4.81.15-3.23 1.67-4.77 4.92-4.92C8.4 2.2 8.8 2.2 12 2.2zm0 3.5a6.3 6.3 0 1 0 0 12.6 6.3 6.3 0 0 0 0-12.6zm0 10.4a4.1 4.1 0 1 1 0-8.2 4.1 4.1 0 0 1 0 8.2zm6.5-10.65a1.47 1.47 0 1 1 0 2.94 1.47 1.47 0 0 1 0-2.94z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About UGS</a></li>
+            <li><a href="#programs">Grant Programs</a></li>
+            <li><a href="#eligibility">Eligibility</a></li>
+            <li><a href="#apply">Apply for Grant</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="data:application/pdf;base64,JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgMTAgMCBSIC9NZWRpYUJveCBbIDAgMCA2MTIgNzkyIF0gL1BhcmVudCA5IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9Db250ZW50cyAxMSAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDkgMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjYgMCBvYmoKPDwKL0NvbnRlbnRzIDEyIDAgUiAvTWVkaWFCb3ggWyAwIDAgNjEyIDc5MiBdIC9QYXJlbnQgOSAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNyAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDkgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago4IDAgb2JqCjw8Ci9BdXRob3IgKFVuaXRlZCBHcmFudCBTdXBwb3J0IFwoVUdTXCkpIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjA2MTMxMTExMTArMDAnMDAnKSAvQ3JlYXRvciAoXCh1bnNwZWNpZmllZFwpKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjA2MTMxMTExMTArMDAnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAoXCh1bnNwZWNpZmllZFwpKSAvVGl0bGUgKFVHUyBHcmFudCBJbmZvcm1hdGlvbiBHdWlkZSkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago5IDAgb2JqCjw8Ci9Db3VudCAzIC9LaWRzIFsgNCAwIFIgNSAwIFIgNiAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjEwIDAgb2JqCjw8Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDE4NjkKPj4Kc3RyZWFtCkdhdWBUYWBjRHUmQTc8WnFDaS4lOloybD82bHFvO0clTmhTUTx1OFleYSgyQWk+LXNON1htWVlpMWVKWlYkVDpwNGtnTj1UWHFiXkthJkNIcGdOPCdTLG4jLV9RVlEiUWlrZVQwW0s7dHFCb05CN21CSkVJRklwNW4zX1JAcV5nS10qIz0oZFsvXihJJSVJWCZxJ2AvLVNJZzInSytISS4hYlVta1tbQDtrRzxpUztFcVdsQlIrTWlSXjRgK2ojal1fRUAlLSRfJVFHTlNpN14iVChnJyleaVI7S0IoXGJKQTZpbzwpazd1ZSZBUWJyPSpcUWwhbU4xNXVLQlglQ2hudDVvJlckSCU1RlhRVVBMYFRPYk9gUS1sbVA4X1g9K0p0ZkFFcFdDVFFlJyhtJWBLQTYuV0NYXV5XSF5aRGRnQVw9MHAlUUNkaDZ1VUsoZ0ZucUlycjBRJU9fazlzXXM2ZFo4NSNBc2RBQjtxYkc9OiIjK2QyXWJxa2JbVSNAYmVMIjoycEYuVUY4VmQyLStSbEA4MjomX18+M2cvVjBBR2c+S21DXiQjW1RtaTdtWzd1dSRIXS0mRF4oMSE5TClTWEVubz9WKyRnaW4oOkFbcXEjU1swMzUtMltqXFxRVT1EWFNqcEwxRzIjMVlaMmEmWCdLJDcqXFQmWio5LXBdZj5SbDNiRVc5U2hmTTErNigtZDVTIT5dUmc8TVUxbjoyOGEiRyhOTFAoP241cERyOXNrT09JczNvLWVzbnNkY19TWSVFKWlzNSdPcTc9TTxAIlswWi1LLEdAJFUiJDRyQjM+JVtGY1pQVEdmaykqZypLJzw/TVJGPiU7bHBSViVFTlhPJWw8L3VqJ0poLlAiYGs/NVFyZGEnLighcjBDYTE+R1tzaz8vUUk/Wz0uZC1AN3JNV2FbU2NNQW46JzZLOFxSI1c+TTpAcSs1QUgtI2c8QjU2Rjp1PyZSYURzIjpnX1NiPmJGNjE6KCI8PU4vUidzQnRBI3U3UWJbZFhyajkoPmdYKi9OJnJrLF9hKSJPamZCSjwqRXVjVGtSWHFlUmcmSmFPNWlNc2U3N1ZHL1MlNmRcPVRKMlMoSXVhOXNER3A0YSVqc2tWNjRLalM2NkU3ZzFxQWMqYmtqVUhYVStoKDc6TkcnMi81ayc+T05cPGc+cWtMRGpcJSo+X3VUN3I7ai84NV5gSkcnckJBcVpfM3FfKyorRlF1THJDRC1HPFUuaUw0JCsvMU1vLV9EXWtjZGdKUXM+J2JyU2xJPmdVOkdxci9nXiouISdFQUtCbE46PS9xazw7aThuITxYVlRdXUdhLmxFTFFMMD1Hbj4wQWJaRClNKTpGOm9LSzlEQ2gvTzokNzRdPWNvIS86UDU+JmFTTnUoOzJBRVJuPD9rP19BVnVNPTZuQWAmTUhLbG0/M2MtMj81TCxbYE0sbTolMUUvL1g8X2hAQFU1bEtRMSUmLGxEPzBRREZLRkxZQE5TKCltP15rTmhlOilJWyZmNytdLj9BYlRmUksobEtxLVpdWztsaWEzbkdtM1JKMEZiT2NBUSMsSG4ncFwtTSokI1pBMmIyVTpiTSgjUzJSJmNMYTpAO1RgLmApbEVNSGNBJFM3K0taMEtjKWhLX3U3WEE2JD5Mb0ZYcWRjIzIiNWFcR2BrK2hrSiNDckgvcFRyQV5YWDI5P0AtME5NMD5AVktuKylzams/YDBoayVsLTRqZUJPXyVYRGc0OyxaISVtWSI1RFo1cVtQIU5aXUBSMk9PRU43YUE6PDBxJ2ZIJ0RYaSssXG9uMStBT1AtPyIhPEA1MElGIjJhTSk5KzdPMWokIm1OVklta3MmV10vTDkrbCNMV1Q6KSVMIlxUPkNtISMsVmNrI1ttYSE5Rmw1NikuQCtFXS1XMiglcUFCbWJJbicxLW9QUD8rL1QobDgzI1haIUplTVhuSmkvMjJGbFI2MjA3JUV1VSleOVFqODVgcEhtXyc6cjsnI3NgaiFrXlcwKE83cF46YFooND5VJ3JYQz01aSdIWFxqM2BsWnM0MEdgTTctJWpWRjRzIkE4Z00qXENFYVIiLSRnYFhRXklba0oiSzIyYU9oZC1fJFxyR0FKailPJEsxVmlLSS87SjFNTEdyVjo4LHJjTGZoLVQ9cmNiRG5PT11oJmtsTD9KQSxUXj1SUz8/PlQ7SlhJRmNFPnFaVCZbWzEwR1k3bCNrZl1tZSMlUDFqcEdvYC4kK1lmPDMsY21sTltiJWUlcC48YHVUIksjZGBrN1orYzU3TV1tZCpFOSZnTztVKWBKZnNyRGgoSGxdLmhCNScxWGhRO25fM0NialxcPXNIYS4ocDtCJidqQCdcXDc0JUVTMkhYRkc4Mi8hb19vakxEZj0kSjo2MldgTjlTYlVYXD5rRT5jSmcmOmZBTTooRC9eOydMKlFcPlNcaChHdGVrcEJoKFxgR2RaRDA+PGNRZyVvV2k5alR+PmVuZHN0cmVhbQplbmRvYmoKMTEgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMjEzNAo+PgpzdHJlYW0KR2F1SEw5bEpjRyZBQDcuYmI7aGBLcm10UWpII2xqZ01PTU5NSmdtJiNTdEw4UT11Mjk2bjBBcWZEZzs0Lio4YVs9R1ssJy5HUWxzN0YiJDBSPF8uMT5sPGQ8cy5eIlxZOE91O28+J3MrW0sldCIhZ25DaTpVPzdzJzxkdWZFYV1ySkU6VixFXFcvYkFxVkRKdF5dIzc2LTZuIUtgS0ZRdDJFUTN1UXQ9WFZuXSdVdTBgKTBfR1AoVUplbUBCLlplKyNpMVVLQyklKipmNjlZaCY1RT1kSG5YJW80SWYhVkJjb0dybyFhZz9WV1E0NiEkJSdwXUA6P08mMlVFSl1lUDFnVm9FKipDZkEwYjdhUDRLTHRUJk9FV1pmV0grRldWNXJDKkFyPUtzVDhTJk0mKUpAXEZaJyhNO0xEPSxcUFBgaGhwUC5OaF9wSzNDLCJcVFZUaTNsY0M8Tm1lZlo1b2IsVDVXakUoX1VWXTU3bFdJMkU6NG1HSlxhS0I3MTs6ZytwQWImIlwvdWdOJDF1XWo8MldeYzNtYCZxUDopbyVFXVk3USI/ZCsmTWxicTxhPlB0VzpxaUpyJC5WUihtZiNLJig2MmdQU2BVa2AjTWtuUSdRSk8wPTZtNTM/XHV1YlReSFJAV0czNCNvXlYiMGZLQjo3WV1gYT5TQV5MWkNqVm9JUDpKcipBZSxraGFcOUhnOnEsX0hbazBeWTgwJERsLS5aYmM0KyRaaWA3LVgrcSxTNiMxW24iKk5Lc1pZZDE+KkheUCgmMDBUSTtwRVQvSXBtQ1I3KC1cUiguQjc+TUJXZ09xODFEa0gxLCczOVQmLGFwVFpSPiM2bUQsOyw6XiNSLCozZDtERDZQLThxRC8jMCdTbzFYOmMqa2AxKD5TMSg+KypBIkdIOG1DYkEvWCtfdVNGLkBrSDs7LUp1NCp0WjtMby8+Y1BhYkFfbF5kMGBxR1tUIV5xU1RjNF4/O2VaNEwrPy1LMElUOEhlUCElYSRPRVhGczBcX1hwczNvcGFQZzxRWVBLVzt1RnREXjJMbjRaOTQvU2UkJl9GTiorMSInYjkzTzduWz06YGBAbjZodCpdZlBtLyxcT1AwZlBrLlJeOWEyYmJSRltWZEYoTVROOyRsPmcqMmRXIW1MX2pBPEhqKDgiYW41UzJDKCQvRkcrMl8rRjRWOXBEZ0AsKF9jRHRVZkc9YikyZCNjbF5UZF9aNWVKbFx1cTBPOWlXKWA7OVIqM2JTMWY3Z047IyRSRjJsIiU+SWguLGxfSEYpOidEQG43Jy1QS2A6JXBFWShvczAkOyQrPFliTC1RJSoxZEljSF1KK3BLLjdcUmBTUGVPMzNIPD5XWFFYQCsuL14qTTdNMTEiTiNXcEgrYmtGc1klWDM5PGlsIkBQU1hISUpLSCZETyRWOzRpVmVNSEE6R1UiX2lNNTonX2VOI0RFYDlyRjoubUQmaTUia0ZsKGZkbV8vQ2xhdT5OJ2lqKSchYEdLMFFiOmhqXjJIb0dSXTtgdEtsNlQnLVdwJz46JEtONnRqTT9fUSxzVEBFUmNwTmhVQ1hMKWJfRiVcWV1WJkppVmhmc1MkRlhjWGluUV9FcGdPPjVNPCwvMjZIQEdhciYjWlVTbS5GQ2JpOjRLMzBbPVAvSGRIOl40bWprbF1lMkErMHBYX14kR1VVWl02XylVN1g6LVpXZCJsR2FmQkVZaFBxNkokR1BGZUpQPTI9UlAic1okJ1FiXTorUWE0IWInQzgvSnVFJGokWlMsZTBBPyYvVTVQRCQuP0A8JkAhRmZYTkQ1RGBjMl1EKEpiJmlIOUcvYzNbPDAoa1FKR0gwJ11BSFxRJ0c6WVsmXHE7Yl9sMmtRQzlTV19ARGtWYEUiPWBNS1NwNCJnPGRqLzZwKzhqSyRXZG5xZkImWFZhLDZsSCw0Tz5xTHU1VlNZQiEuUGUpKEBSalBqRV5pZGctJ1ZhVy0pVlNecF09Zk4kZE5VOXAsIi5FNi9tTlg/VGdSW2ZQbTQvRSg5O2QkVXAmLjZrXyVnUFtgdVJeSCVLWDNbK0lKZHUlTC9rc2YsW19CLkojbDBHYVhkYE1SLzZ0ZkJDKzZCaCwncS0jbzVCcWg9VC9Mb1RQRFFROlM8VEMqQjdFUSo9IT4hPXIsbCxVOkszdFByOVI8OzFdMFE+Ol4zKXBMXyU3M3RtZS5PVmc3IiJePkZkOCUnKmdMLz8jMUF1QWFePCJJZSsoQCMvWDQtdDJlZEFuJidrK0phTSZLMFtcJ0s+OlFaIVFOIklYWEhsQWFHLzhNMnMlW2oiaWwkMilORSs7PUkzY1FaZ1RUTFlTRjRwTC1cZUU5Rm8pNyhqWystTC0jbycyZWU3TD8uVz1aU1xDJ1hnPiheaFJPKTU4L05DaTcwYi0uIygzSlZtK1lZIkROUmI+N108bUxsMCk6KzEsWzBfTEM7aVZoRT5RXjJGb01PLiFIWyE5WklqNXJtQ0lEaUs6ODxpSEZvViQtTmlycDpZXlNdZWYwXydBIjdYQDVyNT5rbklwYDlWcSIzJSgxUlhhaFwvOlkrMm8yXSUsSU1uJFBxVmxzcCZIVihiJD9NNlEsdFVQYFdAWVBxMEBfT2RzX0kjYEtUckZmUU5nUmJtVGVdS28vZnJmXWNYWkU7JT9iOj8kI1tbYVlANDNnKm4kdCFTJz41c0VFTVE+T1kqaSVoVV9sXTZJdCVTQ0FcNlFMWDM4dVQ+Y1VRcjdoWT0wRm86QzFFdVxYLFRLOyUqNEUhPWhfM3JmcEdWWzZvKUghP2A8LnE1WD0rcFAsSSc2bElpV04kVSNAc0NVKEJ+PmVuZHN0cmVhbQplbmRvYmoKMTIgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggNDEyCj4+CnN0cmVhbQpHYXJWSmI+LHIvJkE3YGZrMUNrZGlmSC5ZI1NRZFgkYF5jMWlbLkZbYidAQyxXVlpAKk9xciUmLyQ2NTlmcFQrMyxHTys7L21AMS1pb3UpSmEsaCRcX0BqcDFoVz0kTGBHXDlaK1xPMTpoJT8rVScjWVlcK147bDk4VFVuQzNSZD4sX0wxV0s/dG1LJy1LclpBUCZXMTw3UD9jLE5WLUBjSmhGPE5XWElJT0xTOG5tTFw5OEJKKFZQXVciLFtUb3EzYEc2QCFLczpnS2NvO2M5W10/KXJTQTN0LC9EV0ZETi8xdGlFXDdHaTchVFdxcTBWQj8yK01bOWpYPWNPPVdPPS8qUzBWMnA4cT1QaGRfPWBJdDRbUG5GPic3ZkhGQFRvRDNhLk5pO2FaYyxYMG0vLmFVNVMlKVpHK0g6Ims4QEg4UElSNDRgITRrJUxoJj0sYmskbDhIUCFMZjk8bk0/VDsxXFFlKTxBVSxuR21mKjBgYElUZ2Y2UCI6bUNIKE9BaCRHLjVUS1BGL0tuNl0vOFYsRCZLRlhDdX4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgMTMKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAwMCBuIAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTUgMDAwMDAgbiAKMDAwMDAwMDcwOSAwMDAwMCBuIAowMDAwMDAwOTAzIDAwMDAwIG4gCjAwMDAwMDA5NzEgMDAwMDAgbiAKMDAwMDAwMTI4MCAwMDAwMCBuIAowMDAwMDAxMzUxIDAwMDAwIG4gCjAwMDAwMDMzMTIgMDAwMDAgbiAKMDAwMDAwNTUzOCAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzw5ZmRkYjY2YWRmZDY0ZmY5NjE5MGY0MTU2ZjZiMWU1Yz48OWZkZGI2NmFkZmQ2NGZmOTYxOTBmNDE1NmY2YjFlNWM+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDggMCBSCi9Sb290IDcgMCBSCi9TaXplIDEzCj4+CnN0YXJ0eHJlZgo2MDQxCiUlRU9GCg==" download>Information Guide (PDF)</a></li>
+            <li><a href="#privacy-policy">Privacy Policy</a></li>
+            <li><a href="#terms-of-service">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Information</h4>
+          <ul class="footer-contact">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>3 Liberty Avenue, Suite 400<br>Washington, DC 20001, USA</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>1-800-555-0199 (Toll-Free)</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+              <span>Info@unitedgrantsupport.org</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 United Grant Support (UGS). All rights reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="#privacy-policy">Privacy Policy</a>
+          <a href="#terms-of-service">Terms of Service</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer-disclaimer">
+        United Grant Support (UGS) is an independent assistance and information platform and is not affiliated with, operated by, or endorsed by any government agency. UGS helps connect applicants with grant and assistance programs that may be available to them. All applications are subject to review and eligibility verification.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+/* ============================================
+   United Grant Support (UGS) - Main JS
+   ============================================ */
+
+document.addEventListener('DOMContentLoaded', function () {
+
+  /* ---------- Single-Page App Router ---------- */
+  var gsgPages = ['home', 'about', 'programs', 'eligibility', 'apply', 'faq', 'contact', 'privacy-policy', 'terms-of-service'];
+  var gsgSubAnchors = {
+    housing: 'programs', utility: 'programs', medical: 'programs',
+    disability: 'programs', widow: 'programs', retirement: 'programs', emergency: 'programs'
+  };
+  var gsgPurposeMap = {
+    'Bills': 'Bills',
+    'Housing': 'Housing',
+    'Medical Expenses': 'Medical Expenses',
+    'Disability Support': 'Disability Support',
+    'Widow Assistance': 'Widow Assistance',
+    'Retirement Support': 'Retirement Support',
+    'Emergency Needs': 'Emergency Needs',
+    'Other': 'Other'
+  };
+  var gsgHistory = []; // stack of previously visited page ids, for the Back button
+
+  function gsgGetNavLinks() {
+    return document.querySelectorAll('.main-nav a[href^="#"], .footer-grid a[href^="#"], .footer-bottom-links a[href^="#"]');
+  }
+
+  function gsgSetActiveNav(pageId) {
+    gsgGetNavLinks().forEach(function (link) {
+      var href = link.getAttribute('href').replace('#', '');
+      if (href === pageId) {
+        link.classList.add('active');
+      } else {
+        link.classList.remove('active');
+      }
+    });
+  }
+
+  function gsgApplyPurpose(purpose) {
+    if (!purpose) return;
+    var select = document.getElementById('grantPurpose');
+    if (!select) return;
+    var hasOption = Array.prototype.some.call(select.options, function (opt) { return opt.value === purpose; });
+    if (hasOption) {
+      select.value = purpose;
+      var errorEl = document.getElementById('grantPurposeError');
+      if (errorEl) {
+        errorEl.textContent = '';
+        errorEl.classList.remove('show');
+      }
+      select.classList.remove('invalid');
+    }
+  }
+
+  function gsgShowPage(rawHash, opts) {
+    opts = opts || {};
+    var hash = (rawHash || '').replace('#', '');
+    var subAnchor = null;
+
+    if (gsgSubAnchors[hash]) {
+      subAnchor = hash;
+      hash = gsgSubAnchors[hash];
+    }
+
+    if (gsgPages.indexOf(hash) === -1) {
+      hash = 'home';
+    }
+
+    // Track history for the Back button (avoid consecutive duplicates)
+    if (!opts.skipHistory) {
+      var current = document.querySelector('.page-section.active-page');
+      var currentId = current ? current.id : null;
+      if (currentId && currentId !== hash) {
+        gsgHistory.push(currentId);
+        if (gsgHistory.length > 30) gsgHistory.shift();
+      }
+    }
+
+    gsgPages.forEach(function (id) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      if (id === hash) {
+        el.classList.add('active-page');
+      } else {
+        el.classList.remove('active-page');
+      }
+    });
+
+    gsgSetActiveNav(hash);
+
+    if (opts.purpose) {
+      gsgApplyPurpose(opts.purpose);
+    }
+
+    // Close mobile nav if open
+    var mainNav = document.querySelector('.main-nav');
+    var navOverlay = document.querySelector('.nav-overlay');
+    var navToggle = document.querySelector('.nav-toggle');
+    if (mainNav && mainNav.classList.contains('open')) {
+      mainNav.classList.remove('open');
+      navOverlay && navOverlay.classList.remove('show');
+      navToggle && navToggle.setAttribute('aria-expanded', 'false');
+    }
+
+    if (!opts.skipScroll) {
+      if (subAnchor) {
+        setTimeout(function () {
+          var target = document.getElementById(subAnchor);
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 50);
+      } else {
+        window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+      }
+    }
+
+    // Re-trigger reveal animations and counters for the now-visible page
+    setTimeout(function () {
+      document.querySelectorAll('.page-section.active-page .reveal:not(.in-view)').forEach(function (el) {
+        var rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight + 100) {
+          el.classList.add('in-view');
+        }
+      });
+      document.querySelectorAll('.page-section.active-page .count-up').forEach(function (el) {
+        var rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight + 100 && el.textContent.trim() === '0') {
+          if (typeof animateCounter === 'function') animateCounter(el);
+        }
+      });
+    }, 60);
+  }
+
+  // Handle hash changes (browser back/forward, or any code setting location.hash)
+  window.addEventListener('hashchange', function () {
+    gsgShowPage(window.location.hash, { skipHistory: true });
+  });
+
+  // Global click delegation: handles ALL internal "#" links (nav, footer, buttons,
+  // breadcrumbs, program "Apply" buttons, FAQ/About preview links, etc.) plus the
+  // "Back" buttons -- robust even if links are nested inside other elements.
+  document.addEventListener('click', function (e) {
+    var backBtn = e.target.closest('[data-gsg-back]');
+    if (backBtn) {
+      e.preventDefault();
+      var prev = gsgHistory.pop() || 'home';
+      window.location.hash = '#' + prev;
+      gsgShowPage('#' + prev, { skipHistory: true });
+      return;
+    }
+
+    var link = e.target.closest('a[href^="#"]');
+    if (!link) return;
+
+    var href = link.getAttribute('href');
+    if (!href || href === '#') return;
+
+    var hash = href.slice(1);
+    // If it's a known page or sub-anchor, route via the SPA logic
+    if (gsgPages.indexOf(hash) !== -1 || gsgSubAnchors[hash]) {
+      e.preventDefault();
+      var purpose = link.getAttribute('data-purpose');
+      window.location.hash = href;
+      gsgShowPage(href, { purpose: purpose });
+    }
+    // Otherwise (anchors like #fullName inside the same page) let default behavior happen
+  });
+
+  /* ---------- Mobile nav toggle ---------- */
+  const navToggle = document.querySelector('.nav-toggle');
+  const mainNav = document.querySelector('.main-nav');
+  const navOverlay = document.querySelector('.nav-overlay');
+
+  if (navToggle && mainNav) {
+    navToggle.addEventListener('click', function () {
+      const isOpen = mainNav.classList.toggle('open');
+      navOverlay && navOverlay.classList.toggle('show', isOpen);
+      navToggle.setAttribute('aria-expanded', isOpen);
+    });
+    navOverlay && navOverlay.addEventListener('click', function () {
+      mainNav.classList.remove('open');
+      navOverlay.classList.remove('show');
+      navToggle.setAttribute('aria-expanded', 'false');
+    });
+    // Close on link click (mobile)
+    mainNav.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        mainNav.classList.remove('open');
+        navOverlay && navOverlay.classList.remove('show');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
+  /* ---------- Sticky header shadow on scroll ---------- */
+  const header = document.querySelector('.site-header');
+  if (header) {
+    window.addEventListener('scroll', function () {
+      header.style.boxShadow = window.scrollY > 10
+        ? '0 4px 16px rgba(10,61,145,0.14)'
+        : '0 2px 8px rgba(10,61,145,0.08)';
+    });
+  }
+
+  /* ---------- Scroll reveal animations ---------- */
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && revealEls.length) {
+    const observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    revealEls.forEach(function (el) { observer.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('in-view'); });
+  }
+
+  /* ---------- Animated stat counters ---------- */
+  const counters = document.querySelectorAll('.count-up');
+  if ('IntersectionObserver' in window && counters.length) {
+    const counterObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          animateCounter(entry.target);
+          counterObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.4 });
+    counters.forEach(function (el) { counterObserver.observe(el); });
+  } else {
+    counters.forEach(function (el) { animateCounter(el); });
+  }
+
+  function animateCounter(el) {
+    const target = parseFloat(el.getAttribute('data-target'));
+    const suffix = el.getAttribute('data-suffix') || '';
+    const duration = 1600;
+    const start = performance.now();
+
+    function step(now) {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const value = target * eased;
+      el.textContent = (target % 1 === 0 ? Math.floor(value).toLocaleString('en-US') : value.toFixed(1)) + suffix;
+      if (progress < 1) {
+        requestAnimationFrame(step);
+      } else {
+        el.textContent = (target % 1 === 0 ? target.toLocaleString('en-US') : target.toFixed(1)) + suffix;
+      }
+    }
+    requestAnimationFrame(step);
+  }
+
+  /* ---------- FAQ Accordion ---------- */
+  document.querySelectorAll('.accordion-item').forEach(function (item) {
+    const question = item.querySelector('.accordion-question');
+    const answer = item.querySelector('.accordion-answer');
+    if (!question || !answer) return;
+
+    question.addEventListener('click', function () {
+      const isActive = item.classList.contains('active');
+
+      // Close all items in the same group
+      const group = item.closest('.accordion');
+      if (group) {
+        group.querySelectorAll('.accordion-item').forEach(function (other) {
+          other.classList.remove('active');
+          other.querySelector('.accordion-answer').style.maxHeight = null;
+          other.querySelector('.accordion-question').setAttribute('aria-expanded', 'false');
+        });
+      }
+
+      if (!isActive) {
+        item.classList.add('active');
+        answer.style.maxHeight = answer.scrollHeight + 40 + 'px';
+        question.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  /* ---------- Eligibility Checker (shared logic for Home + Eligibility page) ---------- */
+  var gsgGrantInfo = {
+    bills: { name: 'Utility Bills Grant', anchor: 'utility', purpose: 'Bills', blurb: 'help with electricity, gas, water, or heating bills' },
+    housing: { name: 'Housing Support Grant', anchor: 'housing', purpose: 'Housing', blurb: 'help with rent, mortgage, or housing costs' },
+    medical: { name: 'Medical Assistance Grant', anchor: 'medical', purpose: 'Medical Expenses', blurb: 'help with medical or healthcare expenses' },
+    disability: { name: 'Disability Support Grant', anchor: 'disability', purpose: 'Disability Support', blurb: 'support for individuals living with a disability' },
+    widow: { name: 'Widow Assistance Grant', anchor: 'widow', purpose: 'Widow Assistance', blurb: 'support for those who have recently lost a spouse or partner' },
+    retirement: { name: 'Retirement Support Grant', anchor: 'retirement', purpose: 'Retirement Support', blurb: 'support for retirees and those nearing retirement' },
+    emergency: { name: 'Emergency Financial Assistance Grant', anchor: 'emergency', purpose: 'Emergency Needs', blurb: 'help with sudden, unexpected financial emergencies' },
+    other: { name: 'General Financial Assistance', anchor: null, purpose: 'Other', blurb: 'general financial hardship support' }
+  };
+
+  function setupEligibilityChecker(formId, countryId, situationId, resultId) {
+    var form = document.getElementById(formId);
+    if (!form) return;
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var country = document.getElementById(countryId).value;
+      var situation = document.getElementById(situationId).value;
+      var result = document.getElementById(resultId);
+
+      if (!country || !situation) {
+        result.className = 'eligibility-result review show';
+        result.innerHTML = 'Please select both your country and your current situation so we can give you accurate guidance.';
+        return;
+      }
+
+      var grant = gsgGrantInfo[situation] || gsgGrantInfo.other;
+
+      var actionsHtml = '<div class="eligibility-actions">';
+      if (grant.anchor) {
+        actionsHtml += '<a href="#' + grant.anchor + '" class="btn btn-outline">View ' + grant.name + '</a>';
+      }
+      actionsHtml += '<a href="#apply" class="btn btn-primary" data-purpose="' + grant.purpose + '">Apply for This Grant</a>';
+      actionsHtml += '</div>';
+
+      result.className = 'eligibility-result eligible show';
+      result.innerHTML = '<strong>Good news!</strong> Based on your answers, the <strong>' + grant.name + '</strong> may be a good fit for you &mdash; designed to provide ' + grant.blurb + '. ' +
+        'Complete the full application below so our review team can confirm your eligibility.' + actionsHtml;
+    });
+  }
+
+  setupEligibilityChecker('homeEligibilityForm', 'homeEligCountry', 'homeEligSituation', 'homeEligibilityResult');
+  setupEligibilityChecker('eligibilityForm', 'eligCountry', 'eligSituation', 'eligibilityResult');
+
+
+
+
+  /* ---------- Form Validation Helpers ---------- */
+  function showError(field, message) {
+    field.classList.add('invalid');
+    const errorEl = document.getElementById(field.id + 'Error');
+    if (errorEl) {
+      errorEl.textContent = message;
+      errorEl.classList.add('show');
+    }
+  }
+
+  function clearError(field) {
+    field.classList.remove('invalid');
+    const errorEl = document.getElementById(field.id + 'Error');
+    if (errorEl) {
+      errorEl.textContent = '';
+      errorEl.classList.remove('show');
+    }
+  }
+
+  function isValidEmail(value) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+  }
+
+  function isValidPhone(value) {
+    return /^[+]?[\d\s().-]{7,20}$/.test(value);
+  }
+
+  /* ---------- Grant Application Form ---------- */
+  const grantForm = document.getElementById('grantApplicationForm');
+  if (grantForm) {
+
+    // Custom amount toggle
+    const amountRadios = grantForm.querySelectorAll('input[name="grant_amount"]');
+    const customWrap = document.getElementById('customAmountWrap');
+    const customInput = document.getElementById('customAmount');
+
+    amountRadios.forEach(function (radio) {
+      radio.addEventListener('change', function () {
+        if (radio.value === 'Custom Amount') {
+          customWrap.classList.add('show');
+          customInput.setAttribute('required', 'required');
+        } else {
+          customWrap.classList.remove('show');
+          customInput.removeAttribute('required');
+          customInput.value = '';
+          clearError(customInput);
+        }
+      });
+    });
+
+    // Live-clear errors on input
+    grantForm.querySelectorAll('input, select, textarea').forEach(function (field) {
+      field.addEventListener('input', function () { clearError(field); });
+      field.addEventListener('change', function () { clearError(field); });
+    });
+
+    grantForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      let isValid = true;
+
+      // Required text/select fields
+      const requiredFields = [
+        { id: 'fullName', message: 'Please enter your full legal name.' },
+        { id: 'homeAddress', message: 'Please enter your home address.' },
+        { id: 'dob', message: 'Please enter your date of birth.' },
+        { id: 'email', message: 'Please enter a valid email address.' },
+        { id: 'phone', message: 'Please enter a valid phone number.' },
+        { id: 'gender', message: 'Please select your gender.' },
+        { id: 'occupation', message: 'Please enter your occupation.' },
+        { id: 'grantPurpose', message: 'Please select the purpose of your grant.' },
+        { id: 'additionalInfo', message: 'Please share some details about your situation.' }
+      ];
+
+      requiredFields.forEach(function (item) {
+        const field = document.getElementById(item.id);
+        if (!field) return;
+        if (!field.value || !field.value.trim()) {
+          showError(field, item.message);
+          isValid = false;
+        }
+      });
+
+      // Email format
+      const emailField = document.getElementById('email');
+      if (emailField.value.trim() && !isValidEmail(emailField.value.trim())) {
+        showError(emailField, 'Please enter a valid email address (e.g. name@example.com).');
+        isValid = false;
+      }
+
+      // Phone format
+      const phoneField = document.getElementById('phone');
+      if (phoneField.value.trim() && !isValidPhone(phoneField.value.trim())) {
+        showError(phoneField, 'Please enter a valid phone number, including your country code.');
+        isValid = false;
+      }
+
+      // Grant amount selection (radio group)
+      const amountSelected = grantForm.querySelector('input[name="grant_amount"]:checked');
+      const amountError = document.getElementById('grantAmountError');
+      if (!amountSelected) {
+        if (amountError) amountError.classList.add('show');
+        isValid = false;
+      } else {
+        if (amountError) amountError.classList.remove('show');
+        if (amountSelected.value === 'Custom Amount') {
+          if (!customInput.value || Number(customInput.value) <= 0) {
+            showError(customInput, 'Please enter a custom grant amount greater than $0.');
+            isValid = false;
+          }
+        }
+      }
+
+      // Payment method selection (radio group)
+      const paymentSelected = grantForm.querySelector('input[name="payment_method"]:checked');
+      const paymentError = document.getElementById('paymentMethodError');
+      if (!paymentSelected) {
+        if (paymentError) paymentError.classList.add('show');
+        isValid = false;
+      } else if (paymentError) {
+        paymentError.classList.remove('show');
+      }
+
+      if (!isValid) {
+        const firstError = grantForm.querySelector('.invalid, .error-message.show');
+        if (firstError) {
+          firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+        return;
+      }
+
+      // Submit to Formspree via fetch
+      const submitBtn = grantForm.querySelector('button[type="submit"]');
+      const originalText = submitBtn.textContent;
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Submitting...';
+
+      const formData = new FormData(grantForm);
+
+      fetch(grantForm.action, {
+        method: 'POST',
+        body: formData,
+        headers: { 'Accept': 'application/json' }
+      }).then(function (response) {
+        if (response.ok) {
+          grantForm.style.display = 'none';
+          document.getElementById('formSuccess').classList.add('show');
+          document.getElementById('formSuccess').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else {
+          response.json().then(function (data) {
+            alert((data.errors ? data.errors.map(function(err){return err.message;}).join(', ') : 'Oops! There was a problem submitting your application. Please try again.'));
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalText;
+          });
+        }
+      }).catch(function () {
+        alert('Oops! There was a network problem submitting your application. Please check your connection and try again.');
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalText;
+      });
+    });
+  }
+
+  /* ---------- Contact Form ---------- */
+  const contactForm = document.getElementById('contactForm');
+  if (contactForm) {
+    contactForm.querySelectorAll('input, textarea').forEach(function (field) {
+      field.addEventListener('input', function () { clearError(field); });
+    });
+
+    contactForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      let isValid = true;
+
+      const required = [
+        { id: 'contactName', message: 'Please enter your name.' },
+        { id: 'contactEmail', message: 'Please enter a valid email address.' },
+        { id: 'contactSubject', message: 'Please enter a subject.' },
+        { id: 'contactMessage', message: 'Please enter your message.' }
+      ];
+
+      required.forEach(function (item) {
+        const field = document.getElementById(item.id);
+        if (!field) return;
+        if (!field.value || !field.value.trim()) {
+          showError(field, item.message);
+          isValid = false;
+        }
+      });
+
+      const emailField = document.getElementById('contactEmail');
+      if (emailField.value.trim() && !isValidEmail(emailField.value.trim())) {
+        showError(emailField, 'Please enter a valid email address (e.g. name@example.com).');
+        isValid = false;
+      }
+
+      if (!isValid) return;
+
+      const submitBtn = contactForm.querySelector('button[type="submit"]');
+      const originalText = submitBtn.textContent;
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+
+      const formData = new FormData(contactForm);
+
+      fetch(contactForm.action, {
+        method: 'POST',
+        body: formData,
+        headers: { 'Accept': 'application/json' }
+      }).then(function (response) {
+        if (response.ok) {
+          contactForm.style.display = 'none';
+          document.getElementById('contactSuccess').classList.add('show');
+        } else {
+          alert('Oops! There was a problem sending your message. Please try again.');
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalText;
+        }
+      }).catch(function () {
+        alert('Oops! There was a network problem. Please check your connection and try again.');
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalText;
+      });
+    });
+  }
+
+  /* ---------- Initialize router (after observers/animateCounter are ready) ---------- */
+  gsgShowPage(window.location.hash, { skipScroll: !!window.location.hash, skipHistory: true });
+  if (!window.location.hash) {
+    gsgSetActiveNav('home');
+  }
+
+
+});
+
+  </script>
+
+</body>
+</html>
